@@ -1,98 +1,99 @@
-# 00 — Narrative Pillars & Story Concept
+# 00 — The Big Idea & Story Rules
 
 > **Project:** Crash Camp
-> **Storyline Codename:** *The Quiet Corridor*
-> **Craft Frameworks Applied:** *The Game Narrative Toolbox* (Ch. 2 — Concept & Pillars), *The Art of Game Design* (Jesse Schell — Elemental Tetrad & Lens of Unification), *Story* (Robert McKee — Controlling Idea).
+> **Story Title:** *The Quiet Corridor*
 
 ---
 
-## 1. High-Concept Pitch
+## 1. The Story in One Sentence
 
-### Logline (One Sentence)
-When a winter charter carrying a covered-up industrial archive goes down in a sub-zero mountain dead-zone, a compromised safety auditor must keep a fractured group of strangers alive by firelight—only to discover that rescue isn't coming, a cleanup crew is tracking their beacon, and the saboteur is warming their hands beside him.
+When a winter charter plane carrying secret company files crashes in a freezing mountain valley, a guilty safety inspector has to keep a group of strangers alive by the fire—only to learn rescue isn't coming, a cleanup crew is hunting their signal, and the person who wrecked the plane is sitting right beside him.
 
-### Elevator Pitch (One Paragraph)
-**Crash Camp** is a grounded, episodic 3D psychological survival thriller set in the iron-scarred **Kestrel Basin**. Playing as **Cole Mercer**—a former compliance auditor whose quiet signature years ago helped bury the charter route where his sister vanished—you survive the crash of **Flight 402** and fight through the first freezing night to power an emergency beacon. At sunrise, the signal is acknowledged, yet no Coast Guard comes. Pushing into the pines reveals older wreckage from your sister's lost flight, an intercepted cleanup transmission hunting your fire, and a tight circle of five survivors whose secrets interlock with the missing titanium archive case from the plane. Survival begins as a battle against hypothermia; it ends as a reckoning over who brought the plane down, what complicity costs, and who deserves to walk out of the snow.
+### The Short Summary
+
+**Crash Camp** is a realistic survival mystery set in the freezing, snow-buried **Kestrel Valley**. You play as **Cole Mercer**, a former safety inspector who once signed a shortcut form that helped cover up the dangerous flight route where his sister disappeared three years ago.
+
+Now you survive the crash of **Flight 402** and fight through the first freezing night to power up an emergency rescue beacon. At sunrise, the screen says your signal was received—yet no Coast Guard helicopter ever shows up. Pushing deeper into the snowy forest leads you to an older campsite from your sister's missing flight, a terrifying radio message from a hired cleanup crew hunting your campfire, and five other survivors whose secrets all connect to a locked metal briefcase missing from the plane. Survival starts as a fight against the cold; it ends as a showdown over who brought the plane down, what hiding the truth costs, and who deserves to make it out alive.
 
 ---
 
-## 2. Controlling Idea (Robert McKee)
+## 2. The Big Question at the Heart of the Story
 
-A strong narrative tests one clear thematic argument from both its positive and negative sides through player choices and consequences—never through preachy monologues.
+Every great thriller tests one big idea through hard choices—not through boring lectures.
 
-> **Positive Controlling Idea:**
-> *Survival endures when truth is owned and shared even at the cost of safety, turning frightened strangers into a shelter stronger than the cold.*
+> **The Hopeful Side:**
+> *People survive when they own up to the truth—even when it's scary—because honesty turns frightened strangers into a real team stronger than the cold.*
 >
-> **Negative Controlling Idea (Counter-Idea):**
-> *When people bury their guilt and hoard secrets to stay warm one more night, the shelter itself becomes a trap—and the cold takes them one by one.*
+> **The Dark Side:**
+> *When people hide their guilt and keep secrets just to stay safe one more night, their own shelter turns into a trap—and the cold picks them off one by one.*
 
-Every major scene, moral dilemma, and ending in Crash Camp tests this exact tension: **Self-Preserving Secrecy vs. Costly Honesty.**
-
----
-
-## 3. The Four Narrative Pillars (*Game Narrative Toolbox*, Ch. 2)
-
-These four rules are non-negotiable guardrails for every scene, character interaction, prop, and choice:
-
-### Pillar I — Fire Is Borrowed Time, Not Safety
-In most survival games, lighting a fire is pure comfort. In Crash Camp, fire is a **double-edged symbol**:
-- **Mechanically:** It holds back hypothermia and powers emergency gear.
-- **Narratively:** Smoke rises in daylight, light carries through dark pines, and the beacon draws eyes from outside the basin. Keeping people warm also forces them into one tight ring where lies cannot hide forever.
-
-### Pillar II — Every Artifact Was Carried for a Reason
-Nothing in the Kestrel Basin is generic video-game loot. Every ration crate, manifest fragment, cracked pair of ski goggles, bolted archive case, and rusted fuel drum belongs to a real human chain of decisions spanning **Charter 218 (3 years ago)** and **Flight 402 (today)**. Exploration is forensic archaeology.
-
-### Pillar III — Paranoia Under Scarcity
-The wilderness does not invent villains; it removes polite cover stories. Under sub-zero pressure, every survivor's surface competence cracks to reveal who they really are when calories, medicine, and trust run thin. There are no mustache-twirling monsters—only frightened, compromised, or ruthlessly pragmatic human beings.
-
-### Pillar IV — Complicity Has a Trail
-Nobody on Flight 402 is a pure bystander—least of all the protagonist. The conspiracy works *only* because ordinary professionals signed waivers, filed altered flight plans, took quiet bonuses, or looked the other way. Redemption cannot be bought cleanly; it has to be paid in the open.
+Every big choice and ending in *Crash Camp* tests that exact clash: **Hiding to stay safe vs. telling the truth even when it hurts.**
 
 ---
 
-## 4. Tone, Atmosphere & Emotional Target
+## 3. Four Unbreakable Story Rules
 
-| Dimension | Target Direction | Reference Touchstones |
+These four rules guide every scene, character, clue, and choice in the game:
+
+### Rule 1 — Fire Saves You, But Fire Also Gives You Away
+In most survival games, lighting a fire is purely safe. In *Crash Camp*, fire has two sides:
+- **It keeps you alive:** It stops you from freezing and warms up your dead emergency gear.
+- **It puts you in danger:** Smoke rises into the sky by day, light shines through the trees at night, and your beacon tells the wrong people where you are. Gathering around one small fire also traps six people with dangerous secrets together where lies can't stay hidden for long.
+
+### Rule 2 — Everything You Find Belongs to a Real Story
+Nothing in Kestrel Valley is random video-game junk. Every food crate, wet passenger list, cracked pair of ski goggles, locked metal briefcase, and rusted fuel can is a real clue left behind by real choices—stretching from **Charter 218 (3 years ago)** to **Flight 402 (today)**. Exploring feels like being a detective in the snow.
+
+### Rule 3 — The Cold Strips Away Fake Smiles
+The wilderness doesn't turn people into cartoon monsters; it just peels off their polite masks. When food, warmth, and medicine run low, everyone's true side comes out. There are no cheesy supervillains here—only scared, cornered, or ruthlessly cold human beings.
+
+### Rule 4 — Nobody's Hands Are Completely Clean
+Almost no one on Flight 402 is totally innocent—not even Cole. Big cover-ups only work when regular people sign risky forms, fudge flight plans, take quiet payouts, or look away. Making things right isn't free; you have to face the truth in the open.
+
+---
+
+## 4. Mood, Tone & Style
+
+| Part | What It Feels Like | Similar Stories |
 | :--- | :--- | :--- |
-| **Genre Feel** | Grounded psychological survival thriller & campfire whodunit | *The Long Dark* (isolation/cold), *Firewatch* (intimate mystery & dread), *The Thing* (paranoia in tight shelter), *Severance* / *Michael Clayton* (cold corporate cover-up) |
-| **Emotional Arc** | Shock -> Solitary Grit -> Uncanny Doubt -> Fragile Kinship -> Creeping Paranoia -> Moral Reckoning -> Earned Catharsis | Progression from **Me vs. Cold** -> **Us vs. Cold** -> **Us vs. Each Other** -> **Us vs. The System** |
-| **Voice & Prose** | Terse, physical, understated, subtext-heavy; spoken by tired people in freezing air | Short breaths, half-finished sentences, dry technical jargon colliding with raw fear |
-| **Realism Boundary** | 100% grounded human/industrial reality | Zero supernatural entities, zero sci-fi anomalies, zero secret underground super-weapons |
+| **Genre** | Realistic survival mystery & campfire whodunit | *The Long Dark* (fighting the cold), *Firewatch* (lonely forest mystery), *The Thing* (not knowing who to trust in the snow) |
+| **How the Story Grows** | Shock -> Solo survival -> Growing suspicion -> Teamwork -> Paranoia -> Facing the truth -> Hard-won escape | Starts as **Me vs. The Cold** -> **Us vs. The Cold** -> **Us vs. Each Other** -> **Us vs. The People Hunting Us** |
+| **How People Talk** | Short, tense, natural—how freezing, exhausted people really speak | Quick sentences, pauses, hidden meanings, no long speeches |
+| **Realism Rule** | 100% real-world human drama | No ghosts, no aliens, no monsters, no sci-fi super-weapons |
 
 ---
 
-## 5. Elemental Tetrad Alignment (*The Art of Game Design*, Jesse Schell)
+## 5. How Gameplay and Story Fit Together
 
-Jesse Schell's **Lens of the Elemental Tetrad** and **Lens of Unification** demand that **Story, Mechanics, Aesthetics, and Technology** all reinforce one singular experience rather than pulling in opposite directions.
+Everything in the game—what you do, what you see, and what happens in the plot—pulls in the same direction:
 
 ```mermaid
 flowchart TD
-    CORE["UNIFYING EXPERIENCE: Fragile Human Trust in a Cold, Watched Wilderness"]
-    CORE --- M["MECHANICS: Fire, Warmth, Rationing, Beacon Power, Tracking, Scavenging"]
-    CORE --- S["STORY: Sabotaged Charter, Hidden Guilt, Saboteur in Camp, Cleanup Threat"]
-    CORE --- A["AESTHETICS: Snow, Dark Pine, Amber Firelight, Physical Utilitarian UI"]
-    CORE --- T["TECHNOLOGY: Isolated Three.js Scenes, Persistent GameState Flags, Compact DialogueUI"]
+    CORE["CORE FEELING: Learning Who to Trust in a Freezing, Watched Forest"]
+    CORE --- M["WHAT YOU DO: Tend fire, share food, charge the beacon, track footprints, search wreckage"]
+    CORE --- S["THE STORY: Sabotaged plane, hidden guilt, a traitor in camp, a cleanup crew coming"]
+    CORE --- A["THE LOOK: White snow, dark pines, warm orange firelight, clean simple screens"]
+    CORE --- T["HOW IT PLAYS: 20 focused scenes where your key choices are remembered all the way to the ending"]
 ```
 
-| Tetrad Element | How It Reinforces *The Quiet Corridor* |
+| Part of the Game | How It Supports *The Quiet Corridor* |
 | :--- | :--- |
-| **Mechanics** | Feeding the fire = keeping the group together; powering the beacon = unknowingly inviting the cleanup team; sharing rations or medkits = shifting survivor trust and camp status; inspecting wreckage = building the conspiracy case. |
-| **Story** | Escalates directly *out* of mechanical actions (Act I beacon triggers the Act III Vanguard intercept; Act IV shelter-building creates the intimate pressure cooker where the saboteur operates). |
-| **Aesthetics** | Matches `style_guide.txt`: dark earth/pine palettes, warm amber firelight cutting blue-gray snow, rugged utilitarian typography, zero HUD noise—so the world itself carries the dread. |
-| **Technology** | Fits Crash Camp's modular `BaseScene` lifecycle (`CREATE -> ENTER -> UPDATE -> EXIT -> DISPOSE`) and persistent `GameState` narrative flags, using **Foldback Narrative Structure** so meaningful choices persist across isolated scenes without combinatorial bloat. |
+| **Gameplay** | Feeding the fire keeps the group alive; charging the rescue beacon accidentally tips off the bad guys; sharing food or medicine builds trust; checking the wreckage uncovers the mystery. |
+| **Story** | Every twist grows out of what you actually did—powering the beacon in Act I leads straight to the scary radio message in Act III, and building a cozy camp in Act IV puts the saboteur right inside your circle. |
+| **Visual Style** | Dark forest greens, snow gray-blues, and warm orange firelight—with almost no cluttered menus on screen, so you read clues straight from the world around you. |
+| **Choice Tracking** | Big choices (like who you trust or whether you confess) carry over cleanly from scene to scene and shape which of the 4 endings you unlock. |
 
 ---
 
-## 6. Anti-Cliché Guardrails
+## 6. Clichés This Story Refuses to Use
 
-To keep *Crash Camp* sharp and original, the narrative explicitly rejects these worn-out tropes:
+To keep *Crash Camp* fresh and believable, the story avoids these tired tropes:
 
-1. **No Amnesiac Blank-Slate Survivors:** Survivors remember who they are; they simply have very good reasons to *lie* about parts of it.
-2. **No Secret Sci-Fi / Military Underground Bunker:** The Act V installation is **Relay Outpost 4**, a weathered 1980s meteorological/telemetry relay shed quietly leased by a private risk-mitigation contractor—diesel fumes, rusted steel, cold filing cabinets, completely believable.
-3. **No Cartoon Psychopath Antagonist:** The saboteur (**David Halvorsen**) genuinely believes he is a disciplined professional managing acceptable losses—and his worldview is an uncomfortably sharp reflection of who Cole Mercer used to be.
-4. **No Exposition-Dump Audio Logs:** Every journal entry, manifest line, and radio snippet is brief, fragmented, and written the way real exhausted people actually write or speak under stress.
-5. **No Binary Saint/Villain Choice Menus:** Every major dilemma costs something real (calories, warmth, an ally's trust, or the chance to expose the truth).
+1. **No Memory Loss:** Nobody wakes up with amnesia. Every survivor remembers who they are—they just have strong reasons to hide parts of it.
+2. **No Secret Sci-Fi Underground Lab:** The mysterious building in Act V (**Outpost 4**) is just a rusty old 1980s mountain weather shack secretly rented by a private cleanup firm—cold metal walls, diesel fumes, and metal filing cabinets. Completely believable.
+3. **No Crazy Cartoon Villain:** The saboteur (**David Halvorsen**) stays calm and polite. He genuinely thinks he's just doing a messy job—which makes him a chilling reflection of who Cole used to be.
+4. **No Endless Diaries:** Every note, passenger list, and cassette recording is short, punchy, and written the way exhausted people really write when they're freezing.
+5. **No "Pure Angel vs. Pure Evil" Choices:** Every big decision has a real price—food, warmth, a friend's trust, or your own freedom.
 
 ---
 <!-- NAV_FOOTER -->
-[Table of Contents](./README.md) &nbsp;|&nbsp; [01 — World Bible & Archetypes →](./01_world_bible_and_archetypes.md)
+[Table of Contents](./README.md) &nbsp;|&nbsp; [01 — The Valley & Timeline →](./01_world_bible_and_archetypes.md)

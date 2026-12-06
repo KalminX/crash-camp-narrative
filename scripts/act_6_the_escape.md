@@ -1,256 +1,255 @@
-# Scripts — Act VI (The Escape & All Four Endings)
+# Act VI — The Escape & All Four Endings
 
-> **Scenes Covered:** Scene 15 (*Build the Way Out*), Scene 16 (*The Journey*), Scene 17 (*The Final Night*), Scene 18 (*Rescue*), Scene 19 (*The Ending*)
-> **Arc:** Unified preparation -> Brutal ridge trek past Hannah's cairn -> Full-circle *Final Night* under Vanguard searchlights -> Dawn SAR arrival -> 4 earned endings answering the Controlling Idea
-> **Active Cast:** Surviving cast (Cole, Mara, Tom, Elena, Jun; plus Halvorsen if `RESTRAINED`).
+> **Scenes:** Scene 15 (*Build the Way Out*), Scene 16 (*The Journey*), Scene 17 (*The Final Night*), Scene 18 (*Rescue*), Scene 19 (*The Ending*)
+> **What Happens:** Teaming up to rig the escape gear -> Brutal mountain climb past Hannah's memorial -> Full-circle *Final Night* under Vanguard searchlights -> Dawn Coast Guard rescue -> All 4 earned endings.
+> **Characters:** Surviving team (Cole, Mara, Tom, Elena, Jun; plus Halvorsen if tied up).
 
 ---
 
-## SCENE 15 — BUILD THE WAY OUT *(ACT VI — PACING VALLEY & ENSEMBLE PAYOFF)*
+## SCENE 15 — BUILD THE WAY OUT *(ACT VI — TEAMWORK BREATHER)*
 
-- **Setting:** Relay Outpost 4 & Pine Hollow staging area. Crisp, brilliant sub-zero morning. The six-day storm ceiling has lifted—every ridge peak gleams razor-sharp against cobalt sky.
-- **Value Charge:** *Shattered Aftermath (-) -> Unified Purpose (+)*
-- **Critical Path Goals:**
-  1. Assemble the portable 121.5 MHz ridge broadcast rig using every surviving ally's unique craft skill.
-  2. Decide initial custody of **Case 04-B** (`INTACT` vs. `COPIED` vs. `ABANDONED` at Outpost 4).
+- **Where:** Outpost 4 & Pine Hollow on a crisp, bright blue morning. The six-day winter storm has finally lifted—every mountain peak gleams razor-sharp against the sky.
+- **Mood:** *Shaken aftermath -> United mission*
+- **Goals:**
+  1. Build the portable rescue-tower kit using every survivor's special skill.
+  2. Decide what to do with **Case 04-B** before the tough uphill climb.
 
-### Beat 1 — Every Character Function Unites (Schell Payoff)
-`[VISUAL: Every survivor moves with quiet, stripped-down urgency—no masks left.]`
+### 1. Everyone Plays Their Part
+*No masks or secrets left—everyone moves with quiet, focused teamwork.*
 
-- **At the Generator Bay (Tom):**
-  > **TOM** *(bolting the portable diesel inverter onto a pack frame, wincing once at his taped ribs)*
-  > "Sixty pounds dry, plus two jerrycans. She'll run eight hours in minus thirty if we keep a fire ring three feet from the carb."
-  *(If `Cole_Confessed == true`):*
+- **At the Generator Shed (Tom):**
+  > **TOM** *(bolting the portable diesel generator onto a backpack frame, wincing once at his taped ribs)*
+  > "Sixty pounds dry, plus two fuel cans. She'll run eight hours in minus thirty as long as we keep a fire ring three feet away so the fuel line doesn't freeze."
+  *(If Cole confessed in Scene 14):*
   > **TOM** *(meeting Cole's eyes steadily)*
-  > "Your sister did the hard math three winters ago, Cole. Let's make sure the wires hold."
+  > "Your sister did the hard math three winters ago, Cole. Let's make sure her wires hold."
 
-- **At the Radio Console (Jun & Elena):**
-  > **ELENA** *(writing a crisp 8-digit sequence on Jun's forearm in black marker)*
-  > "That's Vanguard's V-4 lockout override. Bridge pins four and seven like Hannah's note says, punch those eight digits, and the saddle dish locks wide open on civilian 121.5."
-  > **JUN** *(nodding—respect replacing his old sarcasm)*
-  > "Look at you, Vasquez. Not bad for a manifest clerk."
+- **At the Radio Desk (Jun & Elena):**
+  > **ELENA** *(writing a crisp 8-digit code on Jun's forearm in black marker)*
+  > "That's Vanguard's V-4 lockout override. Connect wires four and seven like Hannah's note says, punch in those eight digits, and the mountain dish blasts wide open on Coast Guard channel 121.5."
+  > **JUN** *(nodding—genuine respect replacing his old sarcasm)*
+  > "Look at you, Vasquez. Pretty tough for a flight clerk."
 
 - **At the Medical Bench (Mara & Case 04-B):**
-  > **MARA** *(checking splints and frostbite salve, glancing at the bolted titanium case)*
-  > "Case 04-B weighs twenty-two pounds. Up a knife-edge ridge, that's extra calories and extra frostbite. Tell me straight, Cole—are we carrying it up Kestrel Saddle, or leaving it here to buy ourselves a lighter climb?"
+  > **MARA** *(checking splints and frostbite cream, glancing at the locked metal briefcase)*
+  > "Case 04-B weighs twenty-two pounds. Up a steep icy mountain, that's extra weight and extra frostbite. Tell me straight, Cole—are we hauling it up Kestrel Ridge, or leaving it here for a faster climb?"
 
-> **PLAYER CHOICE (`Case_04B_Status`):**
-> - **[A] Strap Case 04-B & the Corridor Ledger onto your pack.** *(`Case_04B_Status = INTACT` — heavier climb, unlocks full **Ending B**)*
-> - **[B] Pull only the micro-drives & assay vials into a waterproof pouch, leave the heavy steel box.** *(`Case_04B_Status = COPIED` — lighter climb; harder to prove chain-of-custody without full ledger unless `Cole_Confessed == true`)*
-> - **[C] Leave Case 04-B behind on the Outpost bench.** *(`Case_04B_Status = ABANDONED` — fastest climb, steers cleanly toward **Ending A**)*
+> **YOUR CHOICE (CASE 04-B):**
+> - **[A] Strap Case 04-B & the Secret Binder onto your pack.** *(Heavier climb — unlocks the strongest version of **Ending B**)*
+> - **[B] Pack only the small data drives and water files in a waterproof pouch, leave the heavy box.** *(Lighter climb — still unlocks **Ending B**, especially if Cole confessed)*
+> - **[C] Leave Case 04-B behind on the Outpost bench.** *(Fastest climb — steers cleanly toward **Ending A**)*
 
-`[TRANSITION -> Scene 16: The Journey]`
+*Next up -> Scene 16: The Journey*
 
 ---
 
 ## SCENE 16 — THE JOURNEY *(ACT VI)*
 
-- **Setting:** Multi-stage alpine ascent: Pine Hollow -> Frozen River Gorge -> Wind-Scoured Switchbacks -> Kestrel Saddle Approach. Late afternoon sun dropping fast behind jagged western peaks.
-- **Value Charge:** *Determined Push (+) -> Relentless Attrition (-)*
-- **Critical Path Goals:**
-  1. Guide the group across the cracking river shelf and up the steep switchbacks to Kestrel Saddle.
-  2. *(Optional Emotional Beat):* Inspect **Hannah's Ridge Cairn** just below the saddle (`Hannah_Closure` max).
+- **Where:** Grueling uphill trek: Pine Hollow -> Frozen River Gorge -> Steep Rocky Switchbacks -> Kestrel Ridge Approach. Late afternoon sun sinking fast behind jagged peaks.
+- **Mood:** *Determined push -> Racing the clock*
+- **Goals:**
+  1. Lead the group across the river ice and up the steep mountain switchbacks.
+  2. *(Emotional Bonus Beat)* Pause at **Hannah's Rock Memorial** just below the mountain pass.
 
-### Beat 1 — Distant Rotors
-`[SFX: Halfway up the switchbacks, a faint, rhythmic THUMP-THUMP-THUMP echoes off the southern valley walls—still miles away, moving slow and low.]`
+### 1. Distant Helicopter Blades
+*Halfway up the steep rocky slope, a faint, rhythmic **THUMP-THUMP-THUMP** echoes off the valley walls—still miles away, flying low and slow.*
 
-> **JUN** *(freezing on the scree slope)*
-> "Tell me that's wind."
+> **JUN** *(freezing on the rocky trail)*
+> "Tell me that's just the wind."
 
-> **COLE** *(scanning the dimming basin floor far below)*
-> "Twin-blade turbine. Unmarked dark hull sweeping the crash clearing. Sweep-2 just entered the valley."
+> **COLE** *(scanning the dimming valley floor far below)*
+> "Unmarked dark helicopter sweeping the crash clearing. Vanguard's Sweep-2 just entered the valley."
 
 > **ELENA** *(whispering)*
 > "They'll check Pine Hollow next once they see the wreckage is empty."
 
 > **TOM**
-> "Good—buys us until dark to climb above the timberline. Keep moving!"
+> "Good—buys us until dark to climb above the trees. Keep moving!"
 
-### Beat 2 — Optional Emotional Beat: Hannah's Cairn (`Hannah_Closure == 3`)
-*Fifty yards below Kestrel Saddle, tucked behind a wind-carved granite outcrop, stands a low stack of flat alpine stones. Lashed to the top stone—frayed pale pink by three winters of sun and ice—is a tiny knot of **red electrical tape**.*
+### 2. Emotional Moment: Hannah's Memorial
+*Fifty yards below Kestrel Ridge, tucked behind a wind-carved boulder, sits a low stack of flat mountain stones. Tied around the top rock—faded pale pink by three winters of sun and snow—is a tiny knot of **red electrical tape**.*
 
-> **[OBJECT INSPECTION — STONE CAIRN, KESTREL APPROACH]**
-> *Stacked by numb hands thirty yards shy of the pass. She almost made it. Looking north from this rock, the entire saddle mast sits clean against the evening stars.*
+> **YOU EXAMINE: Stone Memorial, Kestrel Ridge**
+> *Stacked by freezing hands thirty yards shy of the pass. She almost made it. Looking north from this rock, the entire rescue tower rises cleanly against the evening stars.*
 
-> **COLE** *(setting his worn photograph gently beneath the top stone; breath steady for the first time in three years)*
-> "I got it from here, Hannah. You can rest."
+> **COLE** *(tucking his worn photo gently beneath the top stone; his breathing steady for the first time in three years)*
+> "I've got it from here, Hannah. You can rest."
 
-*(If `Halvorsen_Fate == RESTRAINED`, Halvorsen stares silently at the cairn as Tom prods him past—saying nothing.)*
+*(If Halvorsen is tied up with the group, he stares silently at the stones as Tom nudges him forward—saying nothing.)*
 
-`[TRANSITION -> Scene 17: The Final Night]`
+*Next up -> Scene 17: The Final Night*
 
 ---
 
 ## SCENE 17 — THE FINAL NIGHT *(ACT VI CLIMAX — FULL CIRCLE)*
 
-- **Setting:** Kestrel Saddle — exposed alpine knife-edge above the treeline (-30°C). An old steel weather mast rises thirty feet into star-pricked black sky. Below in the pitch-black basin, a pale white helicopter searchlight sweeps slowly across Pine Hollow.
-- **Value Charge:** *Encircled Desperation (--) -> Defiant Endurance (+)*
-- **Mechanical & Narrative Echo (Full Circle to Scene 02 — *The Last Fire*):**
-  - **Scene 02:** Cole -> One Fire -> Own Survival -> Trapped by `V-4`.
-  - **Scene 17:** Cole -> Fire + Diesel Inverter + Wounded Allies + Exposed Mast -> Everyone's Survival -> Breaking Open `121.5 MHz`.
-- **Critical Path Goals:**
-  1. Wire the saddle mast override (bridging pins 4 & 7) and launch the public 121.5 MHz distress + assay burst.
-  2. Keep the fire burning, keep the diesel carb thawed, and keep every survivor's warmth above critical until the 100% SAR homing handshake locks at dawn.
+- **Where:** Kestrel Ridge—a bare, wind-blasted mountain pass high above the trees (-30°C). An old steel weather tower rises thirty feet into a star-filled black sky. Far below in the pitch-black valley, a bright white helicopter searchlight sweeps slowly through Pine Hollow.
+- **Mood:** *Surrounded and freezing -> Defiant last stand*
+- **Full Circle to Scene 02 (*The Last Fire*):**
+  - **Scene 02:** Cole -> One Fire -> Saving Himself -> Trapped by `V-4`.
+  - **Scene 17:** Cole -> Fire + Generator + Hurt Friends + Exposed Tower -> Saving Everyone -> Breaking Open `121.5`.
+- **Goals:**
+  1. Connect wires 4 and 7 and launch the public Coast Guard channel `121.5` distress call.
+  2. Keep the campfire blazing, keep the generator thawed, and keep everyone warm until Coast Guard locks onto your signal at dawn.
 
-### Beat 1 — Firing the Open Band
-`[SFX: Wind howls raw across the exposed ridge. Jun's fingers fumble pins 4 and 7 under Cole's headlamp.]`
+### 1. Going Live on the Rescue Channel
+*Freezing wind screams across the ridge. Jun's numb fingers connect wires 4 and 7 under Cole's headlamp.*
 
-> **JUN** *(teeth rattling)*
-> "Pin four... pin seven... Elena, call the last four digits!"
+> **JUN** *(teeth chattering)*
+> "Wire four... wire seven... Elena, yell the last four digits!"
 
 > **ELENA** *(shouting over the gale)*
-> "Seven-zero-four-nine! Hit transmit!"
+> "Seven-zero-four-nine! Hit send!"
 
-`[SFX: High-band relay CLUNKS loud enough to hear over the wind. Red LED flips steady EMERALD GREEN. LCD reads: BROADCASTING — 121.5 MHz PUBLIC EMERGENCY GUARD.]`
+*A heavy metal switch **CLUNKS** loud enough to hear over the wind. The red light flips bright **EMERALD GREEN**. The screen reads: `BROADCASTING — 121.5 PUBLIC EMERGENCY CHANNEL`.*
 
 > **JUN**
-> "We're live! Every commercial jet over the Yukon and every Coast Guard tower within two hundred miles just lit up like Christmas!"
+> "We're live! Every passenger jet and every Coast Guard tower for two hundred miles just lit up like Christmas!"
 
-> **TOM** *(shoving pitch-pine into the wind-sheltered rock hearth beside the coughing inverter)*
-> "Generator's icing up! Keep the coals hot beside the intake or we drop carrier before Coast Guard locks our bearing!"
+> **TOM** *(shoving pine wood into a rock-ring fire right beside the coughing generator)*
+> "Generator's icing up! Keep those flames hot beside it or we lose power before Coast Guard locks our spot!"
 
-### Beat 2 — Searchlights Below (High-Tension Waves)
-*As the player juggles firewood, inverter heat, and checking on shivering allies across the freezing night:*
+### 2. Searchlights in the Dark
+*As you hustle between feeding the fire, warming the generator, and checking on shivering friends:*
 
 - **At 35% Signal Lock:**
-  `[VISUAL: Far below in Pine Hollow, a stark white searchlight cuts through the dark pines—Vanguard's Sweep-2 circling the empty lean-to.]`
+  *Far below in Pine Hollow, a blinding white searchlight slices through the dark pines—Vanguard's Sweep-2 circling your empty shelter.*
   > **MARA** *(huddling beside Elena)*
-  > "They found Pine Hollow. They know we moved north."
+  > "They found Pine Hollow. They know we headed north."
 
-- **At 70% Signal Lock (if `Halvorsen_Fate == ESCAPED`):**
-  `[SFX: Sharp red flare bursts 300 yards down the switchback trail—Halvorsen signaling Sweep-2 up toward Kestrel Saddle!]`
+- **At 70% Signal Lock (Only if Halvorsen escaped in Scene 14):**
+  *A bright red flare shoots up three hundred yards down the trail—Halvorsen signaling Vanguard's chopper straight up toward Kestrel Ridge!*
   > **TOM**
-  > "Halvorsen's firing flares from the lower shelf! They're climbing straight up the saddle—hold the mast, Cole!"
+  > "Halvorsen's firing flares from the lower trail! They're climbing straight for us—hold the tower, Cole!"
 
-- **At 90% Signal Lock (Critical Freeze / Setup for Optional Sacrifice):**
-  `[SFX: Mast coupling shrieks in a 70-knot gust—antenna bracket shears loose, dropping signal strength rapidly!]`
-  > **JUN** *(screaming as signal bars plunge)*
-  > "Lock bolt sheared off the manual clamp! If someone doesn't hold the dish aligned into the south pass, we lose 121.5 before SAR gets a fix!"
+- **At 90% Signal Lock (Critical Moment — Sets Up Optional Sacrifice):**
+  *A violent gust slams the tower—the metal lock-bolt snaps clean off, letting the radio dish swing wildly as signal bars plunge!*
+  > **JUN** *(shouting in panic)*
+  > "The clamp bolt snapped! If someone doesn't hold the dish aimed south by hand, we lose channel 121.5 before Coast Guard gets a lock!"
 
-`[VISUAL: Cole braces himself against the freezing steel mast, locking the alignment arm by hand while Tom & Mara feed the last scraps of spruce into the fire.]`
+*Cole plants both boots against the icy steel pole, locking the dish steady with bare grit while Tom and Mara feed the last scraps of wood into the fire.*
 
-### Beat 3 — Contact on Open Guard
-`[SFX: Static breaks—clear, warm, unmistakable human voice flooding the radio speaker:]`
+### 3. Real Rescue Answers
+*Radio static cracks open—and a clear, warm human voice floods the night:*
 
-> **COAST GUARD SAR (121.5 MHz):**
-> *"—Flight 402 survivors, this is Rescue Six-Zero-Four on guard. We have your 121.5 lock on Kestrel Saddle! Two orange Sikorsky units inbound—ETA twelve minutes. Pop smoke or keep your fire visible. Stay alive up there!"*
+> **COAST GUARD RESCUE (CHANNEL 121.5):**
+> *"—Flight 402 survivors, this is Rescue Six-Zero-Four! We have your 121.5 lock on Kestrel Ridge! Two orange rescue choppers are inbound—twelve minutes out. Keep your fire burning bright. Hang on up there!"*
 
-`[VISUAL: Pale gold sunrise splits the eastern horizon. The dark unlit silhouette of Vanguard's Sweep-2 hovers briefly at the edge of the valley, spots twin orange-and-white SAR strobes cresting the southern pass—banks hard north, and disappears behind the peaks.]`
+*Pale gold sunrise breaks along the eastern horizon. Down at the valley's edge, Vanguard's unmarked dark chopper spots two bright orange-and-white Coast Guard helicopters cresting the southern peaks—banks sharply north, and vanishes behind the mountains.*
 
-`[TRANSITION -> Scene 18: Rescue]`
+*Next up -> Scene 18: Rescue*
 
 ---
 
 ## SCENE 18 — RESCUE *(ACT VI)*
 
-- **Setting:** Kestrel Saddle at sunrise. Gold-and-amber light spilling across endless white ridges. Two bright orange-and-white **Civilian Coast Guard SAR twin-rotors** hover down over the wind-swept snow pad, rotor wash kicking glittering ice dust into the sky.
-- **Value Charge:** *Exhausted Dread (-) -> Stunning Relief & Final Moral Weight (+)*
-- **Dynamic Survivor Reactions (Driven by Persistent Flags):**
+- **Where:** Kestrel Ridge at golden sunrise. Warm light floods across endless snowy peaks. Two bright orange-and-white **Coast Guard helicopters** hover down onto the windswept ridge, blowing glittering clouds of snow dust into the sky.
+- **Mood:** *Total exhaustion -> Stunning relief & final decision*
 
-`[SFX: Deafening, glorious rotor roar. SAR rescue medics drop out of the cabin door waving orange glow-wands.]`
+*Glorious, deafening rotor roar. Orange-suited rescue medics hop out waving bright signal wands.*
 
 - **Tom Kowalski:**
-  - *If `Camp_Cohesion >= 1` and `Cole_Confessed == true`:* Clasps Cole hard by the shoulder, eyes glistening in the cold wind. *"You walked back into the fire for her, Mercer. Let's go home."*
-  - *If `Cole_Confessed == false`:* Nods stiffly once without meeting Cole's eyes, helping Mara toward the cabin ramp.
+  - *If Team Trust is high & Cole confessed:* Grips Cole hard by the shoulder, eyes shining in the freezing wind. *"You walked right back into the fire for her, Mercer. Let's go home."*
+  - *If Cole hid his secret:* Gives one stiff, silent nod without meeting Cole's eyes, helping Mara toward the open ramp.
 - **Dr. Mara Okafor:**
-  - *If `Case_04B_Status == INTACT` or `COPIED`:* Grips Cole's arm firmly, looking down at the case/pouch. *"One last choice, Cole. Once we hand that across the tarmac, there's no taking your name off page one."*
-  - *If `Case_04B_Status == ABANDONED`:* Looks quietly toward Outpost 4 far below. *"We're alive. Maybe that's all we get."*
-- **Elena Vasquez:** Takes one long, trembling breath of sunrise air, finally smiling through frostbitten tears as she boards with Jun.
-- **Jun Park:** Taps the frozen radio handset one last time, grinning crookedly. *"Tell Coast Guard their coffee better be hot."*
+  - *If you carried Case 04-B (or the copied proof):* Grips Cole's arm firmly, glancing down at the evidence. *"One last choice, Cole. Once we hand that across the runway, there's no taking your name off page one."*
+  - *If you left Case 04-B behind:* Looks quietly down toward Outpost 4 far below. *"We're alive. Maybe that's all we get."*
+- **Elena Vasquez:** Takes one long, shaky breath of golden morning air, finally smiling through frozen tears as she climbs aboard beside Jun.
+- **Jun Park:** Taps the frozen radio handset one last time with a crooked grin. *"Tell the Coast Guard their hot chocolate better be real."*
 
-`[TRANSITION -> Scene 19: The Ending]`
-
----
-
-## SCENE 19 — THE ENDING *(4 EARNED BRANCHING RESOLUTIONS)*
-
-*Final dramatic decision at the threshold of extraction—each ending directly answers Robert McKee's Controlling Idea.*
+*Next up -> Scene 19: The Ending*
 
 ---
 
-### ENDING A — QUIET EXTRACTION *("HOME")*
-- **Trigger:** `Case_04B_Status == ABANDONED` **OR** player chooses at the ramp to kick/leave Case 04-B & the Corridor Ledger behind in the snow so everyone boards cleanly with no legal war.
+## SCENE 19 — THE ENDING *(ALL 4 EARNED ENDINGS)*
 
-> **SAR MEDIC** *(shouting over rotors, pulling Cole inside)*
-> "Last man! Grab my hand—we're lifting!"
-
-`[VISUAL: Cabin door slides shut. Warmth hits Cole's skin for the first time in six days. Through the round Plexiglas port, Kestrel Saddle shrinks into endless clean white snow—Case 04-B slowly disappearing under drifting powder beside the dead fire ring.]`
-
-> **COLE** *(voiceover — quiet, hollowed out)*
-> *"Official inquiry logged Flight 402 as sudden winter icing over Kestrel Basin. Halcyon Boreal settled quietly with four families out of court and sealed Station 9 under ten feet of concrete. Every one of us made it home warm. Nobody went to jail. And every November, when the wind hits the glass, I still hear the fire going out."*
-
-> **[END CARD]**
-> `RESCUE CONFIRMED — SURVIVORS ACCOUNTED FOR`
-> `ENDING A: QUIET EXTRACTION`
+*One final decision at the helicopter ramp—answering the story's big question once and for all.*
 
 ---
 
-### ENDING B — BURN THE LEDGER *("THE TRUTH")*
-- **Trigger:** Player carries `Case_04B_Status == INTACT` (or `COPIED`) onto the SAR chopper **AND** chooses to hand the full package—**including Waiver #HB-884**—directly to federal aviation & environmental investigators on the tarmac. *(Reaches fullest catharsis when `Cole_Confessed == true` and `Halvorsen_Fate == RESTRAINED`.)*
+### ENDING A — QUIET ESCAPE *("HOME")*
+- **How You Get It:** You left **Case 04-B** behind at Outpost 4—**OR** at the helicopter ramp you choose to drop the case and secret binder in the snow so everyone flies home with zero courtroom battles.
 
-> **MARA** *(on the chopper bench, voice quiet over the rotor hum as Cole opens the ledger to Page 01)*
-> "You can still pull your waiver out before we land, Cole. Nobody here would say a word."
+> **RESCUE MEDIC** *(shouting over the blades, pulling Cole inside)*
+> "Last one! Grab my hand—we're taking off!"
 
-> **COLE** *(closing the binder cleanly—leaving Page 01 stapled right on top)*
-> "Hannah told me not to walk out quiet. Let them read all of it."
+*The heavy cabin door slides shut. Warmth hits Cole's face for the first time in six days. Through the round window, Kestrel Ridge shrinks into endless clean white snow—Case 04-B slowly disappearing under drifting powder beside the dying campfire.*
 
-`[VISUAL: Tarmac at dusk. Flashing amber beacon lights, press vans behind chain-link fencing, federal investigators signing chain-of-custody tags on Case 04-B and the CVR. Tom stands squarely beside Cole's shoulder as a marshal steps forward—not abandoning him. Mara and Jun wait just behind the barrier, holding up the unredacted Borehole 9 assays.]`
+> **COLE** *(quiet voiceover, hollow)*
+> *"The official report blamed Flight 402 on winter ice over Kestrel Valley. Halcyon Corp paid quiet checks to four grieving families and poured ten feet of concrete over Station 9. Every single one of us made it home warm. Nobody went to jail. And every November, when wind rattles my window glass, I still hear the fire going out."*
 
-> **COLE** *(voiceover — grounded, finally at peace)*
-> *"It took eight months for Halcyon Boreal's board to be indicted. Three weeks longer for them to pull Charter 218's wreckage out of the upper gorge and bring Hannah home properly. My hearing starts Monday. I lost my license, my savings, and maybe five years of my life. Funny thing is—for the first time in three winters, I'm not cold anymore."*
-
-> **[END CARD]**
-> `CORRIDOR EXPOSED — FEDERAL INDICTMENTS FILED`
-> `ENDING B: BURN THE LEDGER`
+> **ENDING CARD:**
+> `RESCUE CONFIRMED — ALL SURVIVORS SAFE`
+> `ENDING A: QUIET ESCAPE`
 
 ---
 
-### ENDING C — OFF THE MANIFEST *("STAY")*
-- **Trigger:** Available when `Camp_Cohesion <= 0` **OR** player explicitly steps back off the landing zone once the final survivor is safely aboard, waving the SAR pilot off.
+### ENDING B — EXPOSE EVERYTHING *("THE TRUTH")*
+- **How You Get It:** You carried **Case 04-B** (or the copied proof) onto the rescue chopper **AND** choose to hand the whole package—**including your own Safety Waiver #884**—straight to federal investigators on the runway. *(Reaches its strongest emotional peak if Cole confessed and brought Halvorsen out tied up!)*
 
-`[VISUAL: Mara, Tom, Elena, and Jun are strapped inside the orange cabin. Cole steps three paces backward into the blowing snowdrift, raises one gloved hand in a flat cut-off gesture, and does not climb the ramp.]`
+> **MARA** *(on the chopper bench, voice quiet over the engine hum as Cole flips the binder open to Page 1)*
+> "You can still tear your waiver out before we touch down, Cole. Nobody in here would breathe a word."
 
-> **JUN** *(leaning out the doorway against the harness, shouting over blades)*
-> "Mercer?! What the hell are you doing—get on the bird!!"
+> **COLE** *(closes the binder cleanly—leaving Page 1 stapled right on top)*
+> "Hannah told me not to walk out quiet. Let them read every page."
 
-> **COLE** *(quiet—unheard over the rotors, smiling faintly for the first time in the game)*
-> "You've got the case. Tell them Cole Mercer didn't make it off 402."
+*A snowy airfield at dusk. Flashing amber lights, news vans lined up outside the fence, federal agents tagging Case 04-B and Flight 402's black box as evidence. Tom stands shoulder-to-shoulder beside Cole as an officer steps forward—refusing to leave him alone. Just behind the barrier, Mara and Jun hold up the water-test proof.*
 
-`[VISUAL: The twin-rotors bank away into golden morning cloud, shrinking to two bright sparks, then silence. Wind settles clean and crisp across Kestrel Saddle. Cole shoulders his axe and pack, turns down the sunlit trail past Hannah's cairn toward the sheltered green quiet of Pine Hollow.]`
+> **COLE** *(steady voiceover, finally at peace)*
+> *"It took eight months for Halcyon's bosses to be arrested. Three weeks after that, search crews pulled Charter 218 out of the upper gorge and brought Hannah home properly. My own court hearing starts Monday. I lost my job, my savings, and maybe a few years of freedom. Funny thing is—for the first time in three winters, I'm not cold anymore."*
+
+> **ENDING CARD:**
+> `COVER-UP EXPOSED — ARRESTS MADE`
+> `ENDING B: EXPOSE EVERYTHING`
+
+---
+
+### ENDING C — VANISH INTO THE WOODS *("STAY")*
+- **How You Get It:** Available if team trust broke down—**OR** if you choose to step back off the landing pad once every other survivor is safely strapped inside, waving the pilot away.
+
+*Mara, Tom, Elena, and Jun are buckled inside the warm orange cabin. Cole takes three slow steps backward into blowing snow, raises one gloved hand in a flat wave-off, and refuses to board.*
+
+> **JUN** *(leaning out the doorway against his harness, yelling over the blades)*
+> "Mercer?! What are you doing—get on the chopper!!"
+
+> **COLE** *(quiet—unheard over the roar, smiling faintly for the first time in the whole story)*
+> "You've got the case. Tell them Cole Mercer didn't make it off Flight 402."
+
+*The twin helicopters bank away into bright morning clouds, shrinking to two orange sparks, then silence. Crisp wind sweeps clean across Kestrel Ridge. Cole hoists his pack, turns back past Hannah's rock memorial, and walks down toward the quiet green shelter of Pine Hollow.*
 
 > **COLE** *(voiceover)*
-> *"Halcyon wrote us off the manifest before the wheels ever left Whitepine. Maybe they did me a favor. Down under the pines, nobody asks you to sign a waiver to keep the fire lit."*
+> *"Halcyon crossed us off the passenger list before our wheels ever left Whitepine. Maybe they did me a favor. Down under the pines, nobody asks you to sign a waiver just to keep a fire lit."*
 
-> **[END CARD]**
-> `MANIFEST STATUS: MISSING — PRESUMED LOST`
-> `ENDING C: OFF THE MANIFEST`
+> **ENDING CARD:**
+> `PASSENGER STATUS: MISSING — PRESUMED LOST`
+> `ENDING C: VANISH INTO THE WOODS`
 
 ---
 
 ### ENDING D — THE LAST WATCH *("SACRIFICE")*
-- **Trigger:** Unlocked when the saddle mast clamp shears in the final minutes (or when `Halvorsen_Fate == ESCAPED` brings Vanguard's ground flare push up the switchbacks) and Cole chooses to stay manually bracing the ridge mast + holding Vanguard off long enough for the SAR chopper to clear the ridge with every other survivor and Case 04-B aboard.
+- **How You Get It:** Triggered when the snapped tower clamp threatens to drop the signal during the final minutes (or if Halvorsen escaped and led Vanguard's ground crew up the switchbacks) and Cole chooses to stay behind holding the dish aligned while everyone else lifts clear with Case 04-B.
 
-`[VISUAL: Rotor blades roar thirty feet away—too steep to hover while the dish alignment wobbles in 70-knot gusts and red flares blink just below the switchback rim.]`
+*Helicopter blades roar thirty feet away—too steep to land smoothly while the radio dish wobbles in howling gusts and red enemy flares blink just below the ridge rim.*
 
-> **TOM** *(grabbing Cole's sleeve at the mast base, eyes fierce)*
-> "Let go of the clamp, Cole! They're on visual—run for the ramp!"
+> **TOM** *(grabbing Cole's coat at the tower base, eyes fierce)*
+> "Let go of the clamp, Cole! They see us—run for the ramp!"
 
-> **COLE** *(shoving Case 04-B into Tom's chest, bracing both boots hard against the frozen steel bracket)*
-> "Vanguard's fifty yards down the scree—if the dish drops, the second bird can't clear the ridge line! Get Mara and the kid in the air, Tom! Go!"
+> **COLE** *(shoving Case 04-B straight into Tom's chest, bracing both boots hard against the frozen metal pole)*
+> "Vanguard's fifty yards down the trail—if the signal drops, the second chopper can't clear the rocks! Get Mara and the kid in the air, Tom! Go!"
 
-`[VISUAL: Tom hesitates half a heartbeat—sees the quiet certainty in Cole's face—and hauls Mara and Case 04-B through the rotor wash into the cabin. The orange Sikorsky pulls hard pitch and lifts cleanly over the golden ridge, banking safely south.]`
+*Tom freezes for half a heartbeat—sees the calm certainty in Cole's eyes—then hauls Mara and Case 04-B through the blowing snow onto the ramp. The bright orange helicopter lifts cleanly into the golden sky and banks safely south.*
 
-`[SFX: Rotor roar fades into wind. The camp fire crackles low beside Cole's boots. Sunlight breaks full gold across the granite shoulder—hitting the tiny scrap of red electrical tape on Hannah's cairn fifty yards below.]`
+*The engine roar fades into mountain wind. The small campfire crackles softly beside Cole's boots. Morning sunlight floods pure gold across the rocky ridge—shining right on the tiny scrap of red electrical tape tied to Hannah's stones fifty yards below.*
 
-`[VISUAL: Cole lets his hands drop from the cold steel mast, sits slowly beside the dying amber embers, and breathes out one long white cloud into the sunrise.]`
+*Cole lets his numb hands drop from the cold steel pole, sits slowly beside the dying orange embers, and breathes out one long white cloud into the sunrise.*
 
-> **COLE** *(whispered, watching the orange dot vanish safe across the southern peaks)*
-> "Made it out, Hannah. Every last one of 'em."
+> **COLE** *(whispered, watching the orange dot disappear safely over the southern peaks)*
+> "Made it out, Hannah. Every single one of 'em."
 
-> **[END CARD]**
-> `SIGNAL HELD UNTIL EXTRACTION COMPLETE`
+> **ENDING CARD:**
+> `SIGNAL HELD UNTIL RESCUE COMPLETE`
 > `ENDING D: THE LAST WATCH`
 
 ---
 <!-- NAV_FOOTER -->
-[← Scripts: Act V — The Truth](./act_5_the_truth.md) &nbsp;|&nbsp; [Table of Contents](../README.md)
+[← Act V — The Truth](./act_5_the_truth.md) &nbsp;|&nbsp; [Table of Contents](../README.md)

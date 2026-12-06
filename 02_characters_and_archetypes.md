@@ -1,182 +1,160 @@
-# 02 — Characters, Archetypes & Relationship Architecture
-
-> **Craft Frameworks Applied:** *The Game Narrative Toolbox* (Ch. 4 — Interactive Character Design, Bios, Voice & Utility), *The Art of Game Design* (Jesse Schell — Lens of Character Function, Lens of the Interpersonal Circumplex, Lens of the Character Web, Lens of Status, Lens of Character Transformation), *The Writer's Journey* (Christopher Vogler — 7 Archetypes adapted with "Double Masks").
+# 02 — Meet the Survivors
 
 ---
 
-## 1. Cast Architecture Overview
+## 1. The Cast at a Glance
 
-**Crash Camp** intentionally limits its living cast to **6 people** (Protagonist + 5 Survivors) plus **2 Ghost Voices** experienced solely through physical artifacts and audio recordings. Every survivor serves **three simultaneous functions**:
-1. **Archetypal Function (Vogler/Jung):** Pushes Cole Mercer's psychological arc forward—wearing an initial *Surface Mask* that cracks to reveal a deeper *True Archetype*.
-2. **Mechanical Function (Schell — Character Function):** Owns a concrete survival capability or camp tension (medicine, repair/firecraft, scouting/manifest decoding, comms/encryption, perimeter authority).
-3. **Conspiracy Tie:** Holds a distinct piece of the Flight 402 / Charter 218 puzzle—and carries a personal secret that makes paranoia around the campfire genuinely earned.
+**Crash Camp** keeps its cast tight and memorable: **6 living survivors** (you + 5 others) plus **2 voices from the past** heard only through notes and recordings. Every survivor matters in three ways:
+1. **A Two-Layer Personality:** Everyone starts out wearing a polite or tough "first-impression mask" that cracks under freezing pressure to show who they really are.
+2. **A Survival Skill:** Everyone brings something the group needs (medical help, repairs, codes, radio tech, or leadership).
+3. **A Hidden Secret:** Everyone is tied to Flight 402 or Charter 218—which is why trust around the campfire feels so tense.
 
-| Character | Age | Role on Flight 402 | Surface Mask | True Archetype (Vogler/Jung) | Gameplay / Camp Function |
+| Character | Age | Role on Flight 402 | First Impression | Who They Really Are | Survival Skill |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| **Cole Mercer** *(PC)* | 36 | Archive Compliance Escort | Competent Outsider | **The Wounded Hero** | Player avatar; scavenger, firekeeper, investigator, camp arbiter |
-| **Dr. Mara Okafor** | 41 | Station 9 Trauma Physician | Calm Caretaker / Mentor | **The Herald & Wounded Healer** | Medical care, rationing ethics, forensic assay analysis |
-| **Tomasz "Tom" Kowalski** | 52 | Charter Flight Mechanic | Hostile Hoarder | **Threshold Guardian -> Reluctant Mentor** | Fire/generator craft, shelter building, wreckage forensics |
-| **Elena Vasquez** | 29 | HBL Logistics Coordinator | Helpful Everyman Ally | **The Shapeshifter** | Foraging, manifest/code reading, camp morale barometer |
-| **David "Dax" Halvorsen** | 38 | Vanguard "Site Security" | Charismatic Co-Leader | **The Shadow** *(Saboteur)* | Camp security rivalry, status pressure, Act V antagonist |
-| **Jun Park** | 24 | Junior Telemetry Tech | Sarcastic Skeptic | **The Trickster -> Truth-Teller** | Repeater/radio decoding, CVR playback, exposes lies |
+| **Cole Mercer** *(You)* | 36 | Guarding Case 04-B | Calm, closed-off professional | **The Guilty Hero** | Scavenging, firekeeping, investigating, leading |
+| **Dr. Mara Okafor** | 41 | Station 9 doctor | Steady caretaker | **The Risk-Taker** who triggered the chase | First aid, splints, understanding the toxic water files |
+| **Tomasz "Tom" Kowalski** | 52 | Plane mechanic | Angry loner | **Tough Gatekeeper -> Loyal Ally** | Building shelter, fixing engines & generators, spotting sabotage |
+| **Elena Vasquez** | 29 | Company flight clerk | Sweet, eager helper | **The Scared Double-Agent** | Reading company codes & radio overrides, keeping morale up |
+| **David "Dax" Halvorsen** | 38 | Private security | Cool, confident co-leader | **The Saboteur** *(Main Villain)* | Leadership rival, quiet intimidation, secret threat |
+| **Jun Park** | 24 | Young radio & tech worker | Sarcastic joker | **The Truth-Teller** | Fixing radios, playing the black box, calling out lies |
 
 ---
 
-## 2. Protagonist Profile (Player Character)
+## 2. Your Character (The Hero)
 
-### Cole Mercer (36) — *The Wounded Hero*
-- **Background:** Former aviation and logistics compliance auditor who spent seven years signing routine safety clearances for northern contractors, including **Halcyon Boreal Logistics**. Now works solo as a private custody escort for decommissioned corporate archives—taking quiet, well-paid northern runs nobody else wants.
-- **The Ghost (Hidden Guilt):** Three years and six months ago, Cole signed **Waiver #HB-884**, clearing Halcyon's flight vendor (*Kestrel Air*) despite overdue fuel-manifold inspections because his supervisor assured him *"it's paperwork, Cole, don't stall winter mobilization."* Six months later, his 26-year-old sister **Hannah Mercer** (a hydrologist at Station 9) vanished aboard **Charter 218** in this exact mountain basin. Cole has never told a living soul that his signature helped put that plane in the air.
-- **Personal Stake in Flight 402:** Cole accepted the escort contract for **Case 04-B** under a quiet promise to deliver the sealed Station 9 compliance ledger south—privately intending to search the archive for Charter 218's suppressed flight records and hand the whole file to a federal prosecutor.
-- **Want (Conscious Goal):** Survive the basin, recover Case 04-B, learn what happened to Hannah, and balance his moral books cleanly.
-- **Need (Internal Transformation):** Stop treating guilt and survival like solitary paperwork. Accept that hiding his own complicity makes him just like Halcyon—and that saving the living matters more than buying quiet absolution.
-- **Fatal Flaw:** **Compartmentalization & Selective Silence.** Under stress, Cole defaults to withholding information *"until he has all the facts"*—which directly fuels camp paranoia unless the player chooses openness.
-- **Player Agency Spectrum:** Cole's baseline voice is controlled, observant, and dry—never robotic. Player choices push him along two axes:
-  - **Guarded Pragmatist** (withholds truths, prioritizes survival/cargo) <-> **Transparent Leader** (owns his mistakes, shares evidence, builds fragile trust).
-- **Voice Fingerprint:** Short, forensic sentences; notices physical details first (*"Port fuel fitting didn't snap. Look at the brass threads—someone scored it."*). Rarely raises his voice; speaks quieter when angry.
-
----
-
-## 3. Core Survivor Profiles (Major NPCs)
-
-### 1. Dr. Mara Okafor (41) — *The Herald & Wounded Healer*
-- **First Appearance:** Act II, Scene 05 (*The Other Survivor*) — found behind a fallen spruce with a splinted ankle and an emergency trauma case.
-- **Surface Mask -> True Archetype:** Appears as the steady, rational **Mentor/Caretaker**; reveals herself as **The Herald** whose secret act set Flight 402's sabotage in motion.
-- **Story & Gameplay Function:** Anchors the camp's physical survival (wounds, hypothermia triage) and pushes the moral question of *whether exposing the truth is worth the lives it endangers*.
-- **Want:** Get the unredacted Station 9 groundwater/medical toxicity assays inside **Case 04-B** to public health authorities before winter thaw spreads the brine into downstream towns.
-- **Need:** Admit that she endangered ten innocent lives by sneaking those assays onto an unguarded charter without warning anyone.
-- **Secret Tied to Flight 402:** The real Station 9 whistleblower (an engineer named **Dr. Henrik Lind**) died suddenly 36 hours before takeoff. Mara forged her way onto Flight 402 under a technician's canceled seat (**"S. Alverez"** on the manifest) and slipped the raw toxicity assays inside Case 04-B right before it was sealed. She also saw **Hannah Mercer's** old hydrology report in Station 9's locked medical annex.
-- **Fatal Flaw:** Utilitarian tunnel vision—treats risk like surgical triage, accepting collateral damage if the larger cure works.
-- **Voice Fingerprint:** Crisp, clinical precision that softens only when tending injuries (*"Your fingers are waxy. Five more minutes and you lose sensation—hold still."*). Never begs; bargains with facts.
-
-### 2. Tomasz "Tom" Kowalski (52) — *Threshold Guardian -> Reluctant Mentor*
-- **First Appearance:** Act III, Scene 06 (*Into the Forest*) — barricaded under a frozen river overhang with salvaged wrenches, engine cowling, and a flare gun shell.
-- **Surface Mask -> True Archetype:** Starts as an abrasive, territorial **Threshold Guardian** blocking Cole's access to tools and trust; transforms into the camp's **Reluctant Mentor & Mechanical Backbone** once Cole proves he isn't Halcyon management.
-- **Story & Gameplay Function:** Enables shelter fortification (Act IV), spots the mechanical proof of sabotage on the engine wreckage, and leads generator/antenna repairs (Act VI).
-- **Want:** Keep his head down, keep the shelter standing, and make it out without ever answering for the past.
-- **Need:** Forgive himself enough to stop pushing allies away—and decide whether loyalty means silence or testimony.
-- **Secret Tied to the Corridor:** Three years ago, Tom was ground mechanic at Whitepine Strip for **Charter 218**. After it vanished, a Vanguard rep paid off his late wife's hospital debt in exchange for signing a backdated de-icing inspection form. **He recognizes Cole's surname the moment he hears it**—because he saw *Mercer* on Hannah's passenger manifest and on Compliance Waiver #HB-884.
-- **Fatal Flaw:** Bitter fatalism—expects institutions and bosses to crush working people, so he trusts steel and firewood over human promises.
-- **Voice Fingerprint:** Clipped, practical, profanity-adjacent grit (*"Snow doesn't care who signed the clipboard. Cut dry spruce or freeze."*). Shows care exclusively through physical acts—fixing a boot lace, sharpening an axe, handing over his spare gloves.
-
-### 3. Elena Vasquez (29) — *The Shapeshifter*
-- **First Appearance:** Act IV, Scene 10 (*More Survivors*) — stumbles into Pine Hollow half-hypothermic after following the smoke scent, shortly before Halvorsen arrives.
-- **Surface Mask -> True Archetype:** Presents as a relieved, cooperative **Ally/Everyman** grateful for shelter; operates as **The Shapeshifter**, caught between genuine terror of Halvorsen and desperate self-preservation.
-- **Story & Gameplay Function:** Decodes Halcyon logistics codes, manifest numbers, and radio callsigns; serves as the emotional bellwether of camp morale—and the hidden weak point Halvorsen pressures in Act IV.
-- **Want:** Stay alive, stay off Vanguard's kill list, and return to her younger brother in the south.
-- **Need:** Stop surviving by complying with people who hold the stick—find the spine to tell the truth even when terrified.
-- **Secret Tied to Flight 402:** At Whitepine Strip, Vanguard threatened to implicate her in falsified customs logs unless she filed Flight 402's transponder under a **private routing code** that kept civilian ATC blind over Kestrel Basin—and programmed the plane's emergency ELT to ping **Channel V-4** instead of 121.5 MHz. She was told it was *"tax-avoidance freight routing."* She had **no idea** the plane was going to be brought down—and realizing Halvorsen survived alongside her traps her in paralyzing dread.
-- **Fatal Flaw:** Reflexive appeasement—agrees with whoever currently holds the highest status in camp.
-- **Voice Fingerprint:** Fast when nervous, apologetic, overly attentive to other people's moods (*"Wait—no, I can take second watch, really, just tell me where you want the tins."*). When cornered, goes eerily still and quiet.
-
-### 4. David "Dax" Halvorsen (38) — *The Shadow (Antagonist)*
-- **First Appearance:** Act 0 Prologue (calm passenger seated near cockpit bulkhead); reappears in Act IV, Scene 10 (*More Survivors*) carrying salvaged ration crates and a flare pistol, having trekked south after stashing Case 04-B at Relay Outpost 4.
-- **Surface Mask -> True Archetype:** Arrives as the decisive, reassuring **Co-Leader / Protector** who brings food and discipline when the camp is exhausted; is secretly **The Shadow**—a dark mirror of Cole Mercer's own compartmentalization taken to its ruthless endpoint.
-- **Story & Gameplay Function:** Drives Act IV's **Status conflict** (competing with Cole for camp leadership), triggers Act IV's storm crisis (re-pinging Vanguard's homing relay), and anchors Act V's psychological confrontation.
-- **Want:** Wait out the storm ceiling, keep Case 04-B intact at Relay Outpost 4, and ensure Vanguard's dawn sweep cleans the valley with zero legal exposure.
-- **Need (Rejected):** Refuses the need—believes morality is a luxury for people who don't understand how infrastructure stays running.
-- **Secret Tied to Flight 402:** **Halvorsen is the saboteur.** Contracted by Vanguard Recovery to bring Flight 402 down near Relay Outpost 4 via a barometric relay splice on the port fuel cutoff so Vanguard's winter chopper could retrieve Case 04-B and report a weather loss. The freak crosswind blew the crippled aircraft 9 miles off target—trapping him in the snow with the witnesses. After crawling from the tail with Case 04-B, he hiked north to stash the case dry at Outpost 4, then doubled back to Pine Hollow once he realized he couldn't wait out a 6-day blizzard alone without fire and medical supplies—and needed to keep the survivors corralled until the ceiling lifted.
-- **Fatal Flaw:** **Clinical Overconfidence.** Because he expects everyone else to act purely out of narrow self-interest (like he does), he underestimates what happens when compromised people finally choose to trust each other.
-- **Voice Fingerprint:** Calm, measured, corporate-military poise; validates people's fears while steering their choices (*"Nobody here wants to freeze over a metal box, Cole. Let's keep everyone breathing until the sky clears."*). Never loses his temper—which makes him terrifying.
-
-### 5. Jun Park (24) — *The Trickster -> Truth-Teller*
-- **First Appearance:** Act III, Scene 08 (*The Signal*) — discovered hunched over the Repeater Ridge solar mast in an oversized parka, cursing at frozen leads.
-- **Surface Mask -> True Archetype:** Acts like an irritating, cynical **Trickster** hoarding batteries, cracking dark jokes, and mocking camp authority; evolves into the camp's indispensable **Truth-Teller**, whose irreverence cuts through everyone else's polite lies.
-- **Story & Gameplay Function:** Unlocks the encrypted VHF sweep intercept (Scene 08), repairs and extracts the Cockpit Voice Recorder audio (Scene 13), and rigs the 121.5 MHz civilian emergency broadcast (Scene 15–17).
-- **Want:** Prove he's not crazy for jumping on that plane—and survive long enough to ruin the people who tried to erase Station 9.
-- **Need:** Learn that skepticism without solidarity just leaves you freezing alone on a ridge.
-- **Secret Tied to Flight 402:** Jun wasn't on the manifest at all. While testing Station 9's telemetry desk the night before decommissioning, he accidentally tuned an unlogged Vanguard test burst mentioning *"whiteout sweep — N-402HB."* Panicking that Station 9's remaining junior crew were going to be stranded or blamed for Borehole 9, he bribed a baggage handler for the aft jump seat—only realizing mid-air he had jumped *onto* the target plane.
-- **Fatal Flaw:** Compulsive deflection—uses sarcasm and suspicion as armor, sometimes alienating allies right when he needs them.
-- **Voice Fingerprint:** Quick, jagged, technical slang mixed with dry gallows humor (*"Good news: the repeater works. Bad news: whoever's listening isn't bringing hot cocoa."*).
+### Cole Mercer (36) — *The Guilty Hero*
+- **Backstory:** Cole used to be a safety inspector who signed off on northern airplanes and work sites for **Halcyon Corp**. Now he works alone as a hired guard transporting locked company files on remote winter flights nobody else wants.
+- **His Secret Guilt:** Three and a half years ago, Cole signed **Safety Waiver #884**, clearing Halcyon's flight company (*Kestrel Air*) even though their engine checks were overdue. His boss told him, *"It's just paperwork, Cole—don't hold up the winter schedule."* Six months later, his 26-year-old sister **Hannah** (a water scientist at Station 9) vanished on **Charter 218** in this exact mountain valley. Cole has never told a single soul that his signature helped put her plane in the sky.
+- **Why He Took This Flight:** Halcyon hired Cole to guard **Case 04-B** on the trip south. Secretly, Cole hoped to peek inside the company files for answers about Hannah's missing flight and turn the truth over to investigators.
+- **What He Wants:** Survive the valley, recover Case 04-B, learn what happened to Hannah, and finally clear his conscience.
+- **What He Needs to Learn:** Stop bottling everything up and trying to solve his guilt alone. Hiding his own mistake makes him no better than Halcyon—saving the people beside him matters more than protecting his reputation.
+- **Biggest Flaw:** **Keeping Secrets to Himself.** Under stress, Cole holds back information *"until he has all the facts"*—which makes other survivors distrust him unless you choose to open up.
+- **How You Shape Him:** Your choices steer Cole between being a **Guarded Loner** (keeps secrets, focuses only on surviving) or an **Honest Leader** (admits his mistakes, shares clues, builds real trust).
+- **How He Talks:** Short, sharp, observant—notices physical details first (*"That fuel pipe didn't break on a tree. Look at the brass—someone sawed it."*). Gets quieter, not louder, when angry.
 
 ---
 
-## 4. The Two Ghost Voices (Absent Characters)
+## 3. The Five Other Survivors
 
-| Character | Connection | Medium of Presence | Emotional Role |
+### 1. Dr. Mara Okafor (41) — *The Risk-Taker & Healer*
+- **When You Meet Her:** Act II, Scene 05 (*The Other Survivor*) — hiding behind a fallen tree with a splinted ankle and a metal first-aid case.
+- **First Impression -> True Self:** Seems like the calm, sensible doctor in the group; turns out to be the bold risk-taker whose secret stunt put a target on Flight 402.
+- **What She Wants:** Get the hidden water-test proof inside **Case 04-B** to public health authorities before the spring melt spreads toxic chemicals into towns downstream.
+- **What She Needs to Learn:** Admit she put ten innocent people in mortal danger by sneaking stolen evidence onto a small plane without warning anyone.
+- **Her Secret:** The real whistleblower at Station 9 (**Dr. Henrik Lind**) died suddenly two days before takeoff. Mara snuck onto Flight 402 using a canceled worker's ticket (**"S. Alverez"** on the passenger list) and slipped the raw water-test files into Case 04-B right before it was locked. She also saw **Hannah Mercer's** old water report back at Station 9.
+- **Biggest Flaw:** **Tunnel Vision.** She's so focused on saving the towns downstream that she treats the people right in front of her like acceptable risks.
+- **How She Talks:** Crisp, direct, medical—softens only when treating someone's wounds (*"Your fingers are turning waxy. Five more minutes and you lose feeling—hold still."*).
+
+### 2. Tomasz "Tom" Kowalski (52) — *Tough Gatekeeper -> Loyal Ally*
+- **When You Meet Him:** Act III, Scene 06 (*Into the Forest*) — camped under a rocky river ledge with salvaged wrenches, plane metal, and a flare shell.
+- **First Impression -> True Self:** Starts out grumpy, territorial, and unwilling to share his fire with "company people." Once Cole proves himself through hard work, Tom becomes the backbone of the camp.
+- **What He Wants:** Keep his head down, keep the shelter standing, and get home without digging up old ghosts.
+- **What He Needs to Learn:** Forgive himself for his past mistake and stand up to tell the truth instead of hiding in silence.
+- **His Secret:** Three years ago, Tom was the mechanic at Whitepine Strip who worked on **Charter 218**. After it vanished, a Vanguard agent paid off his late wife's huge hospital bills ($42,000) in exchange for Tom signing a fake ice-check form. **The second Tom hears the last name "Mercer," he freezes**—because he remembers seeing *Mercer* on Hannah's passenger list and on Safety Waiver #884.
+- **Biggest Flaw:** **Stubborn Bitterness.** Expects powerful bosses to crush working people, so he trusts tools and dry firewood more than human promises.
+- **How He Talks:** Short, blunt, practical (*"Snow doesn't care who signed the clipboard. Chop dry wood or freeze."*). Shows he cares through actions—handing over spare gloves or fixing your gear—not warm speeches.
+
+### 3. Elena Vasquez (29) — *The Scared Double-Agent*
+- **When You Meet Her:** Act IV, Scene 10 (*More Survivors*) — stumbles into Pine Hollow freezing cold after smelling your campfire smoke, right before Halvorsen shows up.
+- **First Impression -> True Self:** Seems like the sweetest, most cooperative person in camp; is actually trapped in sheer terror between Halvorsen and the rest of the group.
+- **What She Wants:** Stay alive, stay off Vanguard's hit list, and make it home to her little brother.
+- **What She Needs to Learn:** Stop saying "yes" to bullies just to survive—and find the courage to speak up even when she's terrified.
+- **Her Secret:** Back at Whitepine Strip, Vanguard threatened to frame her for fake shipping paperwork unless she filed Flight 402 on a **hidden flight route** (so normal air traffic control couldn't track it) and set the plane's rescue beacon to **Channel V-4** instead of the public Coast Guard channel. They lied and told her it was just *"a shortcut to dodge shipping taxes."* She had **no idea** they planned to crash the plane—and seeing Halvorsen walk into camp alive scares her stiff.
+- **Biggest Flaw:** **People-Pleasing Out of Fear.** Automatically agrees with whoever seems strongest in the room.
+- **How She Talks:** Fast and apologetic when nervous (*"No, wait—I can take second watch, really, just tell me where to put the cans."*). Goes completely silent and still when cornered.
+
+### 4. David "Dax" Halvorsen (38) — *The Saboteur (Main Villain)*
+- **When You Meet Him:** Briefly in the Prologue (calm man near the cockpit door); returns in Act IV, Scene 10 (*More Survivors*) carrying intact food crates and a flare gun.
+- **First Impression -> True Self:** Walks into camp like a movie-hero protector—calm, generous with food, taking charge right when everyone is exhausted. In reality, he's **the saboteur**—and a chilling reflection of what Cole would become if he never cared about right and wrong.
+- **What He Wants:** Wait out the storm, keep Case 04-B safe at Outpost 4, and make sure Vanguard's cleanup chopper erases every trace of Flight 402.
+- **His Secret:** **Halvorsen brought Flight 402 down.** Vanguard hired him to rig the left engine's fuel shutoff so the plane would be forced to crash-land right next to Outpost 4, letting him grab Case 04-B cleanly. Freak crosswinds ruined his plan and blew the plane 9 miles south into the deep valley—trapping him with the witnesses. Right after the crash, while Cole was knocked out, Halvorsen unbolted Case 04-B, hiked north to stash it dry inside Outpost 4, realized a 6-day blizzard was locking in, grabbed two dry food crates, and walked back to Pine Hollow pretending to be a lost survivor so he could stay warm and keep everyone from leaving.
+- **Biggest Flaw:** **Cold Overconfidence.** Because he assumes everyone else is just as selfish as he is, he never expects guilty, scared people to finally choose honesty and team up against him.
+- **How He Talks:** Smooth, calm, reasonable—makes bad ideas sound smart (*"Nobody here wants to freeze over a metal box, Cole. Let's just keep everyone breathing until the sky clears."*). Never yells, which makes him even creepier.
+
+### 5. Jun Park (24) — *The Wisecracker -> Truth-Teller*
+- **When You Meet Him:** Act III, Scene 08 (*The Signal*) — huddled by the old solar radio box on Radio Ridge in a huge parka, muttering at frozen wires.
+- **First Impression -> True Self:** Acts like an annoying, sarcastic loner hoarding batteries and cracking dark jokes. Turns into the camp's sharpest ally whose blunt honesty slices right through everyone's lies.
+- **What He Wants:** Prove he wasn't crazy for sneaking onto Flight 402—and survive long enough to ruin the people who tried to bury Station 9.
+- **What He Needs to Learn:** Cracking jokes and distrusting everyone just leaves you freezing alone on a hill.
+- **His Secret:** Jun wasn't even supposed to be on Flight 402. While working the radio desk at Station 9, he accidentally overheard a secret Vanguard radio test mentioning *"Flight 402"* and *"whiteout sweep."* Scared that junior workers were about to be blamed or stranded, he bribed a baggage worker to let him sneak onto the back jump seat—only realizing mid-air that he had snuck *onto* the target plane.
+- **Biggest Flaw:** **Hiding Behind Sarcasm.** Uses jokes and attitude as armor, sometimes pushing away the exact people trying to help him.
+- **How He Talks:** Fast, punchy, dry humor (*"Good news: the radio works. Bad news: whoever's listening isn't bringing hot cocoa."*).
+
+---
+
+## 4. Two Voices From the Past (Never Met Alive)
+
+| Person | Who They Are | How You Experience Them | Why They Matter |
 | :--- | :--- | :--- | :--- |
-| **Hannah Mercer** (26) | Cole's younger sister; hydrologist aboard Charter 218 (3 years ago). | Cracked goggles with red electrical tape, 19 trunk notches, field journal at **The Old Camp (Scene 07)**, and **final cassette tape at Outpost 4 (Scene 13)**. | The emotional heart of the story. Her 19-day fight for survival and the valley bearings she left behind literally save Cole's group—turning Cole's guilt into a baton passed across three winters. |
-| **Captain Arthur Bell** (54) | Pilot of Flight 402; died in cockpit on impact. | **Cockpit Voice Recorder (CVR)** recovered and played in **Act V (Scene 13)**. | Provides the cold, indisputable audio proof of the sabotage: *"Wait—port cutoff's tripped—who opened the bulkhead?! Get back to your seat—"* before the impact alarm swallows his voice. |
+| **Hannah Mercer** (26) | Cole's younger sister; water scientist on Charter 218 (3 years ago). | Cracked ski goggles patched with red tape, 19 tree notches, her journal at **The Old Camp (Scene 07)**, and her **cassette tape at Outpost 4 (Scene 13)**. | The emotional heart of the whole game. Her 19-day fight to survive and the escape notes she left behind literally save Cole's group three winters later. |
+| **Captain Arthur Bell** (54) | Pilot of Flight 402; died in the cockpit on impact. | **The plane's black box (voice recorder)** played in **Act V (Scene 13)**. | Gives undeniable audio proof of sabotage: *"Wait—left fuel cutoff just tripped—who opened the door?! Get back to your seat—"* right before the crash alarm cuts him off. |
 
 ---
 
-## 5. Schell's Interpersonal Circumplex (*The Art of Game Design*, Ch. 18)
+## 5. How the Personalities Clash Around the Fire
 
-Plotting the 6 living survivors across **Dominance ↔ Submission** and **Warmth/Openness ↔ Hostility/Guardedness** guarantees crisp dramatic contrast around every campfire—no two characters occupy the same emotional space:
+Every survivor brings a different energy so campfire scenes never feel flat:
 
-```
-                         DOMINANT (Takes Control)
-                                   ▲
-                                   │
-           Tom Kowalski            │           Dr. Mara Okafor
-        (Gruff, Protective,        │        (Clinical, Composed,
-        Territorial Veteran)       │        Quiet Moral Authority)
-                                   │
-           David Halvorsen         │          Cole Mercer (PC)
-        (Cool, Calculating,        │       [Center-Right -> Shifts
-        Authoritarian Control)     │        by Player Choices]
-  HOSTILE / ◄──────────────────────┼──────────────────────► WARM /
-  GUARDED                          │                        COOPERATIVE
-                                   │
-             Jun Park              │           Elena Vasquez
-        (Prickly, Sarcastic,       │        (Anxious, Accommodating,
-         Anti-Authority)           │         Seeks Shelter & Approval)
-                                   │
-                                   ▼
-                        SUBMISSIVE (Adapts / Reacts)
-```
+| Character | Leadership Style | Attitude Toward Others | Campfire Energy |
+| :--- | :--- | :--- | :--- |
+| **Tom Kowalski** | Takes charge of tools & shelter | Gruff & guarded -> deeply loyal | The tough veteran who hates excuses |
+| **Dr. Mara Okafor** | Quiet authority | Caring about injuries, secretive about her mission | The steady doctor carrying a huge secret |
+| **David Halvorsen** | Smooth, commanding | Friendly on the surface, ice-cold underneath | The charismatic rival trying to steal leadership |
+| **Cole Mercer** *(You)* | Shifts based on your choices | Guarded loner OR open leader | The glue holding the group together—or letting it crack |
+| **Elena Vasquez** | Follows the strongest voice | Warm, anxious, desperate to keep the peace | The nervous helper hiding who she's afraid of |
+| **Jun Park** | Hates being bossed around | Prickly, sarcastic, sharp-eyed | The loud truth-teller who calls everyone's bluff |
 
 ---
 
-## 6. Schell's Character Web (Full Relational Tension)
+## 6. How the Characters Connect to Each Other
 
-A survival thriller lives or dies on **inter-NPC relationships**—not just how NPCs feel about the player.
+Great stories aren't just about how characters feel about *you*—they're about how characters bounce off *each other*:
 
 ```mermaid
 flowchart LR
-    COLE["Cole Mercer (PC)"]
+    COLE["Cole Mercer (You)"]
     MARA["Dr. Mara Okafor"]
-    TOM["Tomasz Kowalski"]
+    TOM["Tom Kowalski"]
     ELENA["Elena Vasquez"]
     DAX["David Halvorsen"]
     JUN["Jun Park"]
 
-    COLE <-->|"Mutual guarded respect; both hiding ties to Station 9"| MARA
-    COLE <-->|"Tom knows Waiver #HB-884; silent resentment -> earned brotherhood"| TOM
-    COLE <-->|"Elena leans on Cole for safety while hiding her flight-plan lie"| ELENA
-    COLE <-->|"Status rivals & psychological mirrors"| DAX
-    COLE <-->|"Skeptical banter -> fierce investigative partners"| JUN
+    COLE <-->|"Wary respect; both hiding ties to Station 9"| MARA
+    COLE <-->|"Tom knows Waiver #884; cold anger -> true brotherhood"| TOM
+    COLE <-->|"Elena looks to Cole for safety while hiding her flight lie"| ELENA
+    COLE <-->|"Leadership rivals & dark reflections of each other"| DAX
+    COLE <-->|"Snarky banter -> loyal detective partners"| JUN
 
-    MARA <-->|"Mara suspects Elena altered the boarding roster"| ELENA
-    TOM <-->|"Tom notices Dax's soot-free boots & military knots"| DAX
-    ELENA <-->|"Paralyzing fear; Dax quietly intimidates her into silence"| DAX
-    JUN <-->|"Jun catches Mara hiding assay vials; mutual truth-hunters"| MARA
-    JUN <-->|"Grumpy grandfather / reckless kid dynamic; build the Act VI rig together"| TOM
+    MARA <-->|"Mara suspects Elena messed with the passenger list"| ELENA
+    TOM <-->|"Tom spots Halvorsen's clean boots & military knots"| DAX
+    ELENA <-->|"Terrified silence; Halvorsen quietly intimidates her"| DAX
+    JUN <-->|"Jun catches Mara hiding test files; fellow truth-hunters"| MARA
+    JUN <-->|"Grumpy grandpa / reckless kid vibe; build the escape rig together"| TOM
 ```
 
 ---
 
-## 7. Schell's Lenses of Status & Character Transformation
+## 7. How Power & People Change Across the 6 Acts
 
-### Status Shifts Across the 6 Acts
-| Act | Who Holds Camp Status? | Why Status Shifts |
+### Who Runs the Camp?
+| Act | Who Has Control? | Why It Shifts |
 | :--- | :--- | :--- |
-| **Act I–II** | **Cole** (by necessity) & **Mara** (medical necessity) | Solo survival shifts to a fragile two-person truce. |
-| **Act III** | **Tom** (tools/bushcraft) -> shared with **Cole** & **Jun** | Tom gates resources until Cole proves grit; Hannah's map makes Cole the emotional compass. |
-| **Act IV** | **Halvorsen** rises to challenge **Cole** | Halvorsen arrives with rations and confidence right as hunger hits, splitting camp loyalty (*Status Threat*). |
-| **Act V** | **Status Collapse -> Truth Reckoning** | Outpost 4's ledger strips *everyone's* mask—Halvorsen's sabotage, Elena's flight plan, Tom's hush money, and Cole's waiver. |
-| **Act VI** | **Collective Shared Leadership** *(or Fractured Isolation)* | If Cole owns his guilt, status flattens into genuine teamwork for the ridge extraction; if Cole stays secret, leadership stays brittle and cold. |
+| **Act I–II** | **Cole** (survival grit) & **Mara** (medical skill) | Fighting the cold alone turns into a cautious two-person team. |
+| **Act III** | **Tom** (tools & fire) -> shared with **Cole** & **Jun** | Tom makes Cole earn his trust; Hannah's map turns Cole into the group's guide. |
+| **Act IV** | **Halvorsen** challenges **Cole** | Halvorsen walks in with food and confidence right when everyone is starving, splitting the camp's loyalty. |
+| **Act V** | **Total Collapse -> Truth in the Open** | Outpost 4's secret binder rips *everyone's* mask off—Halvorsen's sabotage, Elena's flight route, Tom's hush money, and Cole's safety waiver. |
+| **Act VI** | **True Teamwork** *(or Cold Division)* | If Cole owns up to his mistake, the group pulls together as equals for the final climb; if he hides it, trust stays cracked to the very end. |
 
-### Conditional Transformation Matrix
-| Character | Start State (Act I–IV) | Midpoint Crack (Act IV–V) | High-Trust End State | Low-Trust / Fractured End State |
+### How Every Survivor Can Change by the Finale
+| Character | Where They Start | Their Breaking Point (Act IV–V) | High-Trust Ending | Low-Trust Ending |
 | :--- | :--- | :--- | :--- | :--- |
-| **Cole Mercer** | Compartmentalized, guilt-ridden fixer seeking quiet absolution | Sees his own signature in the Corridor Ledger next to Halvorsen's contract | Confesses publicly; leads with transparency even at legal cost | Stays silent; survives mechanically but becomes a colder version of himself |
-| **Dr. Mara Okafor** | Clinical pragmatist hiding her forged seat & smuggled assays | Confronted when Vanguard's sweep threatens the camp her cargo drew | Admits her recklessness; fights to save both people *and* truth | Prioritizes Case 04-B over camp harmony; bitter standoff at extraction |
-| **Tomasz Kowalski** | Bitter loner blaming himself and Cole for Charter 218 | Injured in Act IV Storm; faces his hush-money receipt in Outpost 4 | Forgives Cole (and himself); risks everything to wire the 121.5 MHz mast | Survives stubbornly but refuses to speak to Cole on the helicopter |
-| **Elena Vasquez** | Terrified appeaser lying to stay safe from Halvorsen | Breaks down when Halvorsen re-triggers the beacon in the storm | Defies Halvorsen openly; hands over Vanguard's transponder codes to help hijack the ridge mast | Flees or freezes under pressure during the Act V confrontation, risking injury/loss |
-| **Jun Park** | Cynical lone wolf trusting only wires and numbers | Realizes Hannah's 3-year-old sacrifice handed them their only map | Steps up as the voice on the 121.5 MHz broadcast—no longer running | Keeps recording cynically; escapes alone emotionally |
-| **David Halvorsen** | Poised protector hiding cold corporate lethal efficiency | Exposed by CVR + clean boots + Outpost 4 Case 04-B | Stripped of status; either restrained for prosecution, exiled into the snow, or killed in the Act V struggle depending on player choice | If unchallenged early, causes a casualty during the Act V fallout before being stopped |
+| **Cole Mercer** | Closed-off inspector hiding old guilt | Sees his own signature on page 1 of the secret binder | Confesses openly and leads with honesty, even knowing he could face court | Stays quiet—survives the cold, but stays trapped by his secret |
+| **Dr. Mara Okafor** | Focused only on smuggling the water proof out | Realizes the cargo she hid brought killers after the group | Admits she put everyone at risk and fights to save both people *and* truth | Clings stubbornly to Case 04-B; cold standoff at rescue |
+| **Tom Kowalski** | Bitter loner blaming himself and Cole for Charter 218 | Injured in the blizzard; faces his $42,000 payout receipt | Forgives Cole (and himself); risks everything to power the mountain tower | Survives stubbornly but won't even look at Cole on the rescue chopper |
+| **Elena Vasquez** | Scared helper obeying Halvorsen to stay alive | Breaks down when Halvorsen secretly fires the beacon in the storm | Stands up to Halvorsen and gives Jun the secret override code for the rescue tower | Panics during the Act V fight, letting Halvorsen slip away into the snow |
+| **Jun Park** | Cynical kid trusting only radios and wires | Realizes Hannah's three-year-old bravery handed them their only way out | Steps up proudly to send the Coast Guard broadcast—no longer running | Stays cynical; survives, but closes himself back off |
+| **David Halvorsen** | Smooth "protector" hiding ruthless sabotage | Exposed by the black box, clean boots, and dry Case 04-B | Loses all power; either tied up for arrest, locked out in the snow, or stopped in the fight | If trust collapsed, escapes into the fog and signals the enemy chopper during the finale |
 
 ---
 <!-- NAV_FOOTER -->
-[← 01 — World Bible & Archetypes](./01_world_bible_and_archetypes.md) &nbsp;|&nbsp; [Table of Contents](./README.md) &nbsp;|&nbsp; [03 — Master Story Architecture →](./03_master_story_architecture.md)
+[← 01 — The Valley & Timeline](./01_world_bible_and_archetypes.md) &nbsp;|&nbsp; [Table of Contents](./README.md) &nbsp;|&nbsp; [03 — Full Story & Endings →](./03_master_story_architecture.md)

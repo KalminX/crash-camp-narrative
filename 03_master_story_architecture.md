@@ -1,254 +1,241 @@
-# 03 — Master Story Architecture, Pacing & Foldback Structure
-
-> **Craft Frameworks Applied:** *The Game Narrative Toolbox* (Ch. 5 — Foldback Structure, Critical Path vs. Golden Path, Pacing), *The Art of Game Design* (Jesse Schell — Lens of the Interest Curve, Lens of the Story Machine, Lens of the Obstacle), *Story* (Robert McKee — Scene Value Charges), *The Hero with a Thousand Faces* / *The Writer's Journey* (Mythic Spine).
+# 03 — Full Story & Endings
 
 ---
 
-## 1. Macro Structural Spine (Prologue + 6 Acts / 19 Scenes)
+## 1. The Big Picture (Prologue + 6 Acts / 20 Scenes)
 
-The rewritten campaign retains full drop-in compatibility with Crash Camp's modular 6-Act / 19-Scene engine architecture (`project_requirements.txt`), while transforming every act into a distinct **psychological escalation**:
+*Crash Camp* unfolds like a gripping six-part mystery series—each act raises the stakes from fighting the freezing cold to facing the truth about the people sitting around your fire:
 
-| Act | Title | Mythic Stage (Campbell/Vogler) | Core Dramatic Shift |
-| :--- | :--- | :--- | :--- |
-| **Act 0** | **Prologue: The Storm** | Ordinary World Shattered | False normalcy -> Sudden sabotage disguised as weather |
-| **Act I** | **The Crash** *(Scenes 01–02)* | Crossing the First Threshold | Shock & survival -> False hope of rescue (`CHANNEL V-4`) |
-| **Act II** | **Stranded** *(Scenes 03–05)* | Road of Trials Begins | Solo grit -> Forensic doubt & first fragile human trust |
-| **Act III** | **The Forest** *(Scenes 06–08)* | Approach to the Inmost Cave | "When does rescue come?" -> "Who is hunting our fire?" |
-| **Act IV** | **The Settlement** *(Scenes 09–11)* | Tests, Allies & Enemies | Building shelter -> Campfire paranoia & blizzard betrayal |
-| **Act V** | **The Truth** *(Scenes 12–14)* | The Ordeal & Seizing the Sword | Discovering Relay Outpost 4 -> Every mask ripped off |
-| **Act VI** | **The Escape** *(Scenes 15–19)* | The Road Back & Resurrection | Full circle to *The Last Fire* -> Earned reckoning & choice |
+| Act | Title | How the Story Shifts |
+| :--- | :--- | :--- |
+| **Prologue** | **The Storm** *(Scene 00)* | A normal winter flight -> Sudden sabotage disguised as bad weather |
+| **Act I** | **The Crash** *(Scenes 01–02)* | Fighting to stay alive alone -> False hope when your rescue beacon gets a strange reply (`Channel V-4`) |
+| **Act II** | **Stranded** *(Scenes 03–05)* | Searching the wreckage -> Proof the plane was sabotaged, and your first tense test of trust |
+| **Act III** | **The Forest** *(Scenes 06–08)* | *"When does rescue come?"* flips into *"Who is hunting our campfire?"* |
+| **Act IV** | **The Camp** *(Scenes 09–11)* | Building a hidden home -> Campfire arguments, growing paranoia, and a betrayal in a blizzard |
+| **Act V** | **The Truth** *(Scenes 12–14)* | Breaking into Outpost 4 -> Every single secret and lie gets ripped wide open |
+| **Act VI** | **The Escape** *(Scenes 15–19)* | Full circle back to *The Last Fire* -> Surviving one last freezing night and earning your ending |
 
 ---
 
-## 2. Jesse Schell's Interest Curve Blueprint
+## 2. How the Tension Rises and Falls
 
-Per *The Art of Game Design*, continuous high intensity exhausts the player while flat stretches bore them. Crash Camp's tension follows **deliberate rising waves**—pairing intense survival/confrontation peaks with eerie, intimate valleys of discovery and campfire conversation:
+A good thriller doesn't stay at 100% panic the whole time—that gets exhausting. Instead, *Crash Camp* rises in waves, pairing heart-pounding moments with quiet breathing room where you uncover clues and get to know the survivors:
 
 ```mermaid
 xychart-beta
-    title "Crash Camp — Narrative & Emotional Interest Curve (Scenes 00 to 19)"
+    title "Crash Camp — Tension & Excitement Across All 20 Scenes"
     x-axis ["S00","S01","S02","S03","S04","S05","S06","S07","S08","S09","S10","S11","S12","S13","S14","S15","S16","S17","S18","S19"]
-    y-axis "Tension / Emotional Intensity (1-10)" 1 --> 10
+    y-axis "Tension Level (1-10)" 1 --> 10
     line [8, 6, 7.5, 4.5, 5.5, 7, 5, 6.5, 8.2, 4.8, 6.8, 9, 6.5, 8, 9.5, 6, 7.8, 9.8, 8.5, 7.5]
 ```
 
-**Key Pacing Valleys (Essential Breathing Room):**
-- **Scene 03 (Morning After):** Quiet sunlit snowfall after Scene 02's desperate fire-tending—lets dread seep in through forensic silence.
-- **Scene 07 (The Old Camp):** Slow, mournful archaeology—no timer, just snow, rusted tins, and Hannah's journal.
-- **Scene 09 (Establishing Camp):** Grounded, tactile warmth of building Pine Hollow—so the player *cares* about the home before Act IV's paranoia and storm tear into it.
-- **Scene 15 (Build the Way Out):** Focused, purposeful preparation after Act V's devastating emotional blowout—rallying surviving allies for one final climb.
+**Important Quiet Breathers (So the Big Moments Hit Harder):**
+- **Scene 03 (Morning After):** Quiet sunlit snow after a terrifying night—lets creepy clues sink in.
+- **Scene 07 (The Old Camp):** Slow, emotional discovery—no countdown timer, just snow, rusted cans, and Hannah's journal.
+- **Scene 09 (Building Camp):** Cozy teamwork building Pine Hollow—so you genuinely care about the camp before Act IV's paranoia and storm tear it apart.
+- **Scene 15 (Building the Way Out):** Focused teamwork after Act V's explosive showdown—getting ready for one final climb.
 
 ---
 
-## 3. Foldback Narrative Structure & Persistent Flag System (*Toolbox*, Ch. 5)
+## 3. How Your Choices Carry Through the Story
 
-To deliver deep player agency without unbuildable branching explosion, Crash Camp uses a **Foldback (Diamond) Structure**. Choices meaningfully shift **5 Persistent `GameState` Narrative Flags** that alter dialogue, camp status, Act V confrontation dynamics, and Act VI ending eligibility—while folding cleanly into each major Act set-piece.
+Your big choices genuinely change how survivors treat you, how the Act V showdown plays out, and which of the **4 endings** you unlock—while always steering cleanly into the next big set-piece:
 
 ```mermaid
 flowchart TD
-    S02["Act I: Beacon Pinged on V-4"] --> S05{"Scene 05: Meet Mara"}
-    S05 -->|"Share & Trust"| F1["Flag: Trust_Mara +1"]
-    S05 -->|"Interrogate / Withhold"| F2["Flag: Trust_Mara -1"]
-    F1 --> S08["Act III: Repeater Intercept (Vanguard Sweep)"]
+    S02["Act I: Beacon Replied on Channel V-4"] --> S05{"Scene 05: Meeting Mara"}
+    S05 -->|"Share Food & Help"| F1["Mara Trusts You More"]
+    S05 -->|"Accuse Her Immediately"| F2["Mara Stays Guarded"]
+    F1 --> S08["Act III: Catching Vanguard's Radio Message"]
     F2 --> S08
     S08 --> S11{"Scene 11: Blizzard Betrayal"}
-    S11 -->|"Save Injured Tom & Fire"| F3["Flag: Camp_Cohesion +1"]
-    S11 -->|"Chase Silhouette in Storm"| F4["Flag: Early_Suspect_Dax = true"]
-    F3 --> S14{"Scene 14: Outpost 4 Reckoning"}
+    S11 -->|"Save Injured Tom & Fire"| F3["Stronger Team Trust"]
+    S11 -->|"Chase Shadow in Storm"| F4["Early Proof Against Halvorsen"]
+    F3 --> S14{"Scene 14: Outpost 4 Showdown"}
     F4 --> S14
-    S14 -->|"Confess Waiver #HB-884 Publicly"| F5["Flag: Cole_Confessed = true"]
-    S14 -->|"Hide Waiver / Deflect"| F6["Flag: Cole_Confessed = false"]
-    F5 --> S17["Act VI: The Final Night (Kestrel Saddle)"]
+    S14 -->|"Confess Waiver #884 Openly"| F5["Cole Tells the Truth"]
+    S14 -->|"Hide Waiver / Make Excuses"| F6["Cole Keeps It Hidden"]
+    F5 --> S17["Act VI: The Final Night on Kestrel Ridge"]
     F6 --> S17
-    S17 --> S19{"Scene 19: Final Decision + Flags"}
-    S19 --> EA["Ending A: Quiet Extraction"]
-    S19 --> EB["Ending B: Burn the Ledger"]
-    S19 --> EC["Ending C: Off the Manifest"]
+    S17 --> S19{"Scene 19: Final Decision"}
+    S19 --> EA["Ending A: Quiet Escape"]
+    S19 --> EB["Ending B: Expose Everything"]
+    S19 --> EC["Ending C: Vanish Into the Woods"]
     S19 --> ED["Ending D: The Last Watch"]
 ```
 
-### Core Persistent Narrative Flags (For Future `GameState` Integration)
-| Flag Name | Type | What Drives It | Downstream Payoff |
-| :--- | :--- | :--- | :--- |
-| `Camp_Cohesion` | Integer (-3 to +5) | Ration sharing, Tom's rescue in storm, transparent leadership, resolving camp disputes | Determines whether survivors work seamlessly in Act VI and whether anyone refuses to board or breaks rank |
-| `Cole_Confessed` | Boolean | Whether Cole publicly owns signing Waiver #HB-884 in Scene 14 | Unlocks Tom's full forgiveness and enables the strongest version of **Ending B (Burn the Ledger)** |
-| `Case_04B_Status` | Enum (`INTACT`, `COPIED`, `BURNED`, `ABANDONED`) | Player choices in Scenes 12, 15, and 19 | Gates **Ending A** vs **Ending B** and changes how Mara and Halvorsen react |
-| `Halvorsen_Fate` | Enum (`RESTRAINED`, `EXILED`, `KILLED`, `ESCAPED`) | Act V climax confrontation (Scene 14) | If `ESCAPED`, Vanguard's ground sweep reaches Kestrel Saddle faster in Scene 17, increasing pressure toward **Ending D** |
-| `Hannah_Closure` | Integer (0 to 3) | Finding Hannah's goggles/journal (S07), cassette tape (S13), and ridge cairn (S16) | Unlocks Cole's deepest internal lines and shifts emotional framing of all 4 endings |
+### Five Big Things the Story Remembers
+| What's Tracked | What Shapes It | How It Pays Off Later |
+| :--- | :--- | :--- |
+| **Team Trust** | Sharing food, rescuing Tom in the blizzard, honest leadership, settling camp fights | Decides whether the team works smoothly in Act VI—or breaks apart under pressure |
+| **Did Cole Confess?** | Whether Cole admits signing Safety Waiver #884 in front of everyone in Scene 14 | Earns Tom's forgiveness and unlocks the strongest version of **Ending B (Expose Everything)** |
+| **What Happened to Case 04-B** | Carry the whole locked case, copy only the proof, or leave it behind | Decides whether you can prove Halcyon's crimes at rescue (**Ending A** vs. **Ending B**) |
+| **What Happened to Halvorsen** | Tied up, locked out, stopped in the fight, or escaped into the snow | If he escapes, he fires flares to lead the enemy helicopter right up the ridge during Scene 17 |
+| **Hannah's Memory** | Finding Hannah's goggles & journal (S07), her cassette tape (S13), and her rock memorial (S16) | Unlocks Cole's most emotional moments and deepens all 4 endings |
 
 ---
 
-## 4. Master Scene-by-Scene Beat Sheet (19 Scenes + Prologue)
-
-Every scene specifies its **McKee Value Charge Turn** (what emotional/dramatic truth flips), **Critical Path** (mandatory progression), **Golden Path** (intended investigative arc), and **Optional Environmental Lore**.
+## 4. Scene-by-Scene Story Walkthrough (All 20 Scenes)
 
 ---
 
-### ACT 0 — PROLOGUE: THE STORM
+### PROLOGUE — THE STORM
 
 #### Scene 00 — Flight 402
-- **Location / Weather:** Cabin interior of twin-turboprop Tail `N-402HB`; screaming blizzard night.
-- **Value Charge:** *Controlled Routine (+) -> Catastrophic Betrayal (-)*
-- **Critical Path:** Brief playable/cinematic prologue. Cole checks the bolted steel latches on **Case 04-B** beneath seat 2B. Through flickering cabin lights, he glances across the aisle: Dr. Mara gripping her coat tightly, Elena biting her thumbnail, Jun muttering over a handheld scanner, and a calm stranger (**Halvorsen**) stepping out from the cockpit bulkhead seconds before Engine 1 dies—not sputtering from ice, just *clicking silent*.
-- **Golden Path Hook:** Plants two silent visual clues players won't understand until Act V: Halvorsen's hand wiping dry grease from his cuff, and the cockpit warning light reading `PORT FUEL CUTOFF — MANUAL`.
+- **Where:** Inside Flight 402, a small twin-engine charter plane fighting through a fierce night blizzard.
+- **Mood Shift:** *Normal routine -> Sudden disaster*
+- **What Happens:** Cole checks the bolts holding **Case 04-B** (a locked metal briefcase) under Seat 2B. Glancing around the flickering cabin, he notices Dr. Mara gripping her coat, Elena nervously biting her nail, Jun sneaking peeks at a pocket radio scanner, and a calm stranger (**Halvorsen**) stepping away from the cockpit door seconds before the left engine dies—not sputtering from ice, just *clicking off*.
+- **Hidden Clue for Later:** Halvorsen wipes dark grease off his wrist cuff, and through the cracked cockpit door a warning light flashes: `LEFT FUEL CUTOFF — MANUAL`.
 
 ---
 
-### ACT I — THE CRASH *(Solo Survival & False Hope)*
+### ACT I — THE CRASH *(Surviving Alone & False Hope)*
 
 #### Scene 01 — The Crash
-- **Location / Weather:** Crash Clearing (South Basin Floor); nightfall, snow drifting across smoldering aluminum.
-- **Value Charge:** *Disoriented Helplessness (-) -> Grim Determination (+)*
-- **Critical Path:** Wake beside the sheared fuselage. Salvage emergency rations and cockpit medkit (discovering Captain Bell dead at the yoke). Inspect the half-buried Emergency Beacon—battery dead, requires thermal/crank charge.
-- **Golden Path Discovery:** Seat 2B's steel retaining bracket is **unbolted, not snapped**—**Case 04-B is already gone.**
-- **Optional Lore:** Cracked cabin boarding stub stamped *WHITEPINE STRIP — UNSCHEDULED CHARTER*.
+- **Where:** Crash Clearing on the freezing valley floor at dusk. Broken plane body resting in a deep snow trench; left engine still glowing dull orange.
+- **Mood Shift:** *Dazed shock -> Fighting to stay alive*
+- **What Happens:** Cole wakes in the snow, salvages emergency food and the cockpit first-aid kit (finding Captain Bell dead at the controls), and digs out the plane's emergency rescue beacon—its battery is dead from the cold and needs campfire warmth plus hand-cranking to work.
+- **Key Discovery:** The metal bracket under Seat 2B isn't snapped—its four bolts were **unscrewed cleanly**. **Case 04-B is already gone.**
 
 #### Scene 02 — The Last Fire
-- **Location / Weather:** Crash Clearing; deep sub-zero night (-26°C).
-- **Value Charge:** *Imminent Death (-) -> Fragile Relief (+)* -> *Subtle Uncanny Doubt (-)*
-- **Critical Path:** Gather fallen spruce logs from the dark treeline, keep the campfire roaring against freezing gusts, and hold beacon power at peak until transmission locks.
-- **Climax / Ending Beat:** Pale gray sunrise breaks. Beacon screen flashes: `SIGNAL ACKNOWLEDGED — CHANNEL V-4`. No civilian SAR acknowledgment code (`121.5`), just `V-4`. Silence returns. No rotor blades.
+- **Where:** Crash Clearing in pitch-black -26°C night.
+- **Mood Shift:** *Near freezing -> Relief -> Creepy doubt*
+- **What Happens:** Cole hauls fallen pine logs from the dark woods, keeps his campfire burning through biting gusts, and charges the rescue beacon until it locks onto a signal.
+- **Cliffhanger Ending:** Gray dawn breaks. The beacon screen flashes: `SIGNAL RECEIVED — CHANNEL V-4`. Not the public Coast Guard rescue channel (`121.5`)—just `V-4`. Hours pass. Still dead silence. No helicopters come.
 
 ---
 
-### ACT II — STRANDED *(Forensic Doubt & First Human Friction)*
+### ACT II — STRANDED *(Proof of Sabotage & First Ally)*
 
 #### Scene 03 — Morning After
-- **Location / Weather:** Crash Clearing; stark blue-white dawn, eerie silence.
-- **Value Charge:** *False Hope of Rescue (+) -> Chilling Suspicion (-)*
-- **Critical Path:** Investigate the wreckage in daylight. Retrieve the soaked **Flight Manifest** (lists 8 passengers—Wait: seat 4A is listed as *S. Alverez, Male*, yet Cole saw a woman sitting there; Jun isn't listed at all). Inspect the sheared port engine—the brass fuel line wasn't torn by trees; it shows **clean file/cutter scoring**.
-- **Golden Path Hook:** Spot two sets of boot tracks leaving the wreckage: one erratic, limping trail speckled with crimson drops heading east into Timberline; a second crisp, heavy tread heading north toward the ridge.
+- **Where:** Crash Clearing in bright, eerily quiet morning light *(Breather Scene)*.
+- **Mood Shift:** *Waiting for rescue -> Chilling suspicion*
+- **What Happens:** Cole investigates the plane in daylight. He finds the wet **Passenger List** (Seat 4A says *S. Alverez, Male*, even though a woman sat there—and the kid in the back isn't listed at all). Checking the broken left engine, he sees clean **metal saw marks** on the brass fuel pipe—not broken tree branches.
+- **Where to Go Next:** Two sets of footprints leave the wreckage: a limping trail with drops of blood heading east into the pine woods, and a steady, heavy trail marching straight north toward the mountain ridge.
 
 #### Scene 04 — Search for Survivors
-- **Location / Weather:** Timberline Pines; overcast, wind-driven spindrift.
-- **Value Charge:** *Isolation (-) -> Urgent Pursuit (+)*
-- **Critical Path:** Follow the bloodied trail through dense snowbound spruce, navigating windfalls and maintaining body heat.
-- **Golden Path Discovery:** Recover a torn orange parka snag and a dropped **Halcyon Boreal Medical ID** reading *DR. M. OKAFOR — STATION 9*—a name nowhere on Flight 402's manifest.
-- **Optional Lore:** Fresh axe-blazes from *years* ago partially healed into old spruce bark (foreshadowing The Old Camp).
+- **Where:** Dense snow-packed pine woods.
+- **Mood Shift:** *Lonely -> Urgent rescue chase*
+- **What Happens:** Cole follows the blood trail through deep snow and fallen trees. On a snapped branch he finds a dropped **Station 9 ID badge** for **Dr. Mara Okafor**—a name nowhere on the passenger list. Along the way, he also notices years-old hatchet marks carved into tree trunks by someone who was lost here long before Flight 402.
 
 #### Scene 05 — The Other Survivor
-- **Location / Weather:** Spruce Windfall Hollow; dusk falling.
-- **Value Charge:** *Suspicious Standoff (-) -> Fragile Alliance (+ or Tense Truce)*
-- **Critical Path:** Find **Dr. Mara Okafor** propped against deadfall with a splinted ankle, guarding an aluminum trauma kit. First major branching dialogue: **Share rations & splint properly / Confront her forged manifest name first / Demand to know who took Case 04-B.**
-- **Narrative Turn:** Mara reveals the first piece of the wider truth—Flight 402 wasn't a routine transfer, and whoever walked out with Case 04-B knew exactly what was inside. Survival is no longer just calories; it is **people**.
+- **Where:** Beneath a fallen spruce tree at dusk.
+- **Mood Shift:** *Tense standoff -> Fragile truce*
+- **What Happens:** Cole finds **Dr. Mara Okafor** propped against frozen roots with a homemade ankle splint, gripping a heavy metal wrench beside her first-aid kit. **Big Choice #1:** Share your food and help her right away, confront her fake ticket first, or demand to know who took Case 04-B.
+- **The Reveal:** Mara admits Flight 402 was no accident—she secretly slipped proof of Halcyon's poisoned water into Case 04-B before takeoff, and whoever unscrewed it walked north.
 
 ---
 
 ### ACT III — THE FOREST *(We Are Not the First)*
 
 #### Scene 06 — Into the Forest
-- **Location / Weather:** Frozen River Gorge & Granite Overhang; biting midday wind.
-- **Value Charge:** *Fragile Duo (+) -> Hostile Gatekeeper (-) -> Earned Cooperation (+)*
-- **Critical Path:** Moving away from the exposed clearing, Cole and Mara cross shelf ice along the gorge following faint woodsmoke. They encounter **Tomasz "Tom" Kowalski** holed up under a rock ledge with salvaged aircraft tools. Tom acts as a classic **Threshold Guardian**—hostile, hoarding tools, refusing to share fire with "Halcyon suits."
-- **Golden Path Beat:** Cole must win Tom over via practical action (hauling dry driftwood / helping Mara treat Tom's frostbitten hand) and sharp dialogue. The instant Tom hears *"Cole Mercer,"* his face hardens—he lets them stay, but says nothing yet about *why* he knows that name.
+- **Where:** Frozen River Gorge & rock overhang.
+- **Mood Shift:** *Cautious duo -> Grumpy barrier -> Earned teamwork*
+- **What Happens:** Following thin woodsmoke across groaning river ice, Cole and Mara find plane mechanic **Tomasz "Tom" Kowalski** camped under a rock ledge with salvaged tools. Tom refuses to help "Halcyon company people" until Cole hauls dry wood and Mara bandages Tom's frostbitten hand. The second Tom hears Cole's last name—*Mercer*—his face goes stone-cold, though he won't say why.
 
 #### Scene 07 — The Old Camp
-- **Location / Weather:** Sheltered Cedar Clearing upstream; quiet, heavy snowfall *(Pacing Valley)*.
-- **Value Charge:** *Present Survival (+) -> Haunted Past / Devastation (--)*
-- **Critical Path:** Following old tree blazes, the trio uncovers a collapsed 3-year-old olive canvas camp buried in snowdrift: rusted tins stacked in threes, 19 tally marks carved into spruce bark, a hand-drawn ridge map, and a pair of cracked ski goggles held together with **red electrical tape**.
-- **Emotional Gut-Punch:** Inside a waterproof pouch lies **Hannah Mercer's field journal** from **Charter 218**. Cole realizes his sister didn't die on impact—she survived here for 19 days, saw a red obstruction light on the northern ridge, and marched toward it. Tom quietly avoids Cole's eyes, holding back his own secret about Charter 218.
+- **Where:** Quiet cedar clearing upstream, snow falling softly *(Breather Scene)*.
+- **Mood Shift:** *Surviving today -> Heartbreaking blast from the past*
+- **What Happens:** Following old tree marks, the trio finds a collapsed 3-year-old green tent, three rusted cans stacked upside-down on a stump, 19 tally marks carved into a tree trunk, and cracked ski goggles patched with **red electrical tape**.
+- **Emotional Gut-Punch:** Inside a waterproof pouch is **Hannah Mercer's journal** from **Charter 218**. Cole's sister didn't die in the crash—she lived here for 19 days, spotted a blinking red light on the north ridge, and hiked toward it. Tom stares away guiltily, hiding his own secret about Charter 218. **Big Choice #2:** Share Hannah's journal openly, pocket it quietly, or press Tom hard right now.
 
 #### Scene 08 — The Signal
-- **Location / Weather:** Repeater Ridge; bitter twilight wind overlooking the whole dark basin.
-- **Value Charge:** *Desperate Hope for Rescue (+) -> Existential Dread (--)*
-- **Critical Path:** Following Hannah's map bearings to an old solar VHF repeater mast, the group collides with **Jun Park**, already stripping frozen wire to jump-start the receiver. Together they wire Tom's salvage battery into the mast.
-- **Act III Climax (The Big Flip):** Static clears into a clipped, cold encrypted burst Jun partially decodes:
-  `"...Vanguard-Actual to Sweep-2. Beacon 402 confirmed Kestrel South. Weather ceiling holding 72 hours. Hold departure until ridge clears. Confirm Case 04-B intact. Standard zero-witness protocol applies..."`
-- **Story Flip:** The central question permanently shifts from *"When will rescue come?"* to **"How do we stay invisible until we find a way out—and who put us on this plane?"**
+- **Where:** Radio Ridge at twilight, overlooking the dark valley—with a tiny red light blinking far across the northern mountain.
+- **Mood Shift:** *Hope for rescue -> Pure dread*
+- **What Happens:** Following Hannah's compass notes to an old solar radio box, the group runs into **Jun Park** trying to jump-start it. Wiring Tom's salvaged battery into the box pulls in a chilling radio message:
+  `"...Vanguard-Actual to Sweep-2. Beacon 402 spotted in Kestrel South. Storm holds 72 hours. Wait until skies clear. Make sure Case 04-B is intact. Standard no-witness rule applies..."`
+- **The Big Flip:** The question isn't *"When will rescue come?"* anymore. It's **"How do we stay hidden until we escape—and who brought us down?"**
 
 ---
 
-### ACT IV — THE SETTLEMENT *(Community, Paranoia & The Wolf at the Fire)*
+### ACT IV — THE CAMP *(Home, Paranoia & The Wolf at the Fire)*
 
-#### Scene 09 — Establishing Camp
-- **Location / Weather:** Pine Hollow (natural windbreak below the treeline); clear, freezing afternoon *(Pacing Valley)*.
-- **Value Charge:** *Hunted Fugitives (-) -> Grounded Home / Solidarity (+)*
-- **Critical Path:** Abandoning the exposed wreckage, the four survivors establish **Crash Camp**: build a lean-to windbreak, wood cache, supply rack, and a **hooded low-smoke firepit** hidden under dense evergreen canopy.
-- **Narrative Purpose:** Lets the player invest emotionally and mechanically in the camp—hearing Tom and Jun bicker affectionately over wire gauges while Mara quietly asks Cole about Hannah.
+#### Scene 09 — Building Camp
+- **Where:** Pine Hollow—a wind-sheltered pocket under thick evergreens that breaks up campfire smoke *(Breather Scene)*.
+- **Mood Shift:** *Hunted fugitives -> Real home & teamwork*
+- **What Happens:** The four survivors build **Crash Camp**: a sturdy lean-to shelter, dry woodpile, and sunken hidden firepit. Tom and Jun trade grumpy jokes while Mara quietly checks in on Cole. You actually feel safe for one warm night.
 
 #### Scene 10 — More Survivors
-- **Location / Weather:** Pine Hollow; dusk, falling snow.
-- **Value Charge:** *Safe Circle (+) -> Status Fracture & Creeping Paranoia (-)*
-- **Critical Path:** **Elena Vasquez** stumbles into camp half-frozen, claiming she hid in the tail debris until her food ran out. Twenty minutes later, **David Halvorsen** walks out of the north treeline carrying two intact ration crates, warm blankets, and a flare pistol.
-- **Camp Friction (Schell's Status Lens):** Halvorsen immediately wins over exhausted nerves with calm authority—arguing they should stay hidden, burn nothing visible, and wait for spring. Ideological rift erupts around the fire: **Wait & Hide (Halvorsen/Elena) vs. Push to the Ridge Light (Cole/Jun) vs. Protect the Assays (Mara) vs. Conserve Fuel (Tom).**
-- **Fair-Play Clues (Golden Path):** Elena visibly flinches whenever Halvorsen steps behind her; inspecting gear reveals **Halvorsen's boots have zero black aircraft soot**—unlike every other survivor's.
+- **Where:** Pine Hollow at dusk as snow picks up.
+- **Mood Shift:** *Warm safety -> Divided loyalty & creeping paranoia*
+- **What Happens:** **Elena Vasquez** stumbles into camp half-frozen. Twenty minutes later, **David Halvorsen** walks calmly out of the north woods carrying two dry food crates, warm blankets, and a flare gun.
+- **Campfire Clash:** Halvorsen wins over exhausted nerves with smooth confidence—arguing they should sit tight and wait for planes instead of climbing the mountain.
+- **Fair Clues:** Elena flinches whenever Halvorsen steps behind her. And if you look closely, **Halvorsen's boots have zero black crash soot**, and his "salvaged" food crates are **bone-dry and smell like diesel oil**, not jet fuel!
 
 #### Scene 11 — The Storm
-- **Location / Weather:** Pine Hollow; catastrophic 36-hour whiteout blizzard (near-zero visibility).
-- **Value Charge:** *Fragile Community (+) -> Crisis & Active Betrayal (--)*
-- **Critical Path:** The storm's final violent surge hits. Shelter roof beam cracks, fire drops toward embers, and Tom takes a heavy rib/hypothermia injury bracing the frame. Mid-blizzard, Jun shouts from the pack cache: **the salvaged Emergency Beacon is gone—and a faint red pulse just blinked from the ridge trail.** Someone in camp just re-pinged Vanguard's frequency!
-- **Major Mid-Game Dilemma:** Cole cannot be in two places at once:
-  - *Stay to haul wood, shore up the shelter, and stabilize Tom with Mara* (`Camp_Cohesion +1`, Tom owes you his life), **OR**
-  - *Sprint into the whiteout after the silhouette* (you find the ditched beacon flashing `V-4` and a snapped Vanguard glove strap -> `Early_Suspect_Dax = true`, but the shelter suffers damage and camp trust strains).
+- **Where:** Pine Hollow during a roaring 36-hour blizzard.
+- **Mood Shift:** *Shaky community -> Disaster & betrayal*
+- **What Happens:** Heavy snow cracks the shelter roof beam—pinning Tom underneath and scattering the campfire. At that exact second, Jun yells that **the rescue beacon was stolen**—and a red light blinks up the north trail as a dark figure re-pings Vanguard's Channel V-4!
+- **Big Choice #3:** You can't be in two places at once:
+  - *Stay to lift the beam off Tom and save the fire* (stronger team trust, Tom owes you his life),
+  - *Sprint into the blizzard after the figure* (you find the ditched beacon + Halvorsen's torn black glove strap, proving he's the traitor early—but Tom gets hurt worse), OR
+  - *Send Jun to track while you help Tom* (splits the risk; Jun gets frostbitten fingers).
 
 ---
 
-### ACT V — THE TRUTH *(Relay Outpost 4, The Ledger & The Saboteur)*
+### ACT V — THE TRUTH *(Outpost 4, The Binder & The Showdown)*
 
-#### Scene 12 — The Facility (Relay Outpost 4)
-- **Location / Weather:** Granite shoulder of Kestrel Ridge; eerie post-storm calm, frost-coated corrugated steel bunker.
-- **Value Charge:** *Fear of the Unknown (-) -> Cold Certainty (+)*
-- **Critical Path:** Following the storm-night boot tracks and Hannah's bearing map, Cole leads a small recon party up to **Relay Outpost 4**—a rusted 1980s weather-telemetry station retrofitted by Vanguard Recovery with a diesel generator, transponder relay, and cold storage lockers.
-- **Visual Gut-Punch:** The generator pan is still faintly warm with fresh diesel. Inside on a bolted steel bench sits **Case 04-B**—completely dry, latches untouched, no snow melt beneath it.
+#### Scene 12 — Outpost 4
+- **Where:** Rocky shoulder of the northern mountain, right beneath the blinking red light.
+- **Mood Shift:** *Fear of the unknown -> Cold certainty*
+- **What Happens:** As the blizzard clears, Cole, Mara, and Jun follow fresh tracks up to **Outpost 4**—a rusty old 1980s metal weather shack rented by Vanguard. The diesel generator outside is still warm. Inside on a bolted metal workbench sits **Case 04-B**—completely dry, untouched, with zero melted snow underneath.
 
 #### Scene 13 — The Records
-- **Location / Weather:** Relay Outpost 4 Archive Bay & Radio Desk; cramped amber work-lamp light.
-- **Value Charge:** *Hunting an External Villain (+) -> Devastating Self-Reckoning (--)*
-- **Critical Path:** Search the Outpost's physical records and hook up Jun's battery to the salvaged **Cockpit Voice Recorder (CVR)**:
-  1. **CVR Audio:** Captain Bell's final 14 seconds—*"Port cutoff's tripped—who opened the bulkhead?! Get back to your seat—"* proving mid-air manual sabotage.
-  2. **Hannah Mercer's Cassette Tape:** Recorded three winters ago in this exact room—she found Charter 218's stripped transponder, realized the crash was staged, and left the 121.5 MHz antenna override notes before marching into the ridge storm so someone else might get out.
-  3. **The Corridor Ledger:** Four tail tags nailed inside the locker (including `N-218KA`), Vanguard's contract with **D. Halvorsen**, Elena's signed off-corridor transponder slip, Tom's hush-money voucher for Charter 218—and clipped to the very first page: **Compliance Waiver #HB-884, signed by COLE MERCER.**
-- **Narrative Peak:** Nobody in camp has clean hands. The player holds the match that can burn *everyone*—including Cole himself.
+- **Where:** Outpost 4's cramped archive room and radio desk under a single yellow work-lamp.
+- **Mood Shift:** *Catching a villain -> Heartbreaking look in the mirror*
+- **What Happens:** Inside the shack, the whole conspiracy falls into place:
+  1. **Four Plane Tail-Tags** hang inside a locker like trophies—including `N-218KA` (Hannah's flight) and an empty hook for `N-402HB`.
+  2. **The Black Box (Voice Recorder):** Jun wires up Flight 402's black box and plays Captain Bell's last 14 seconds—*"Left cutoff light just tripped—who opened the door?! Get back to your seat—"* proving mid-air sabotage.
+  3. **Hannah's Cassette Tape:** Taped under the desk with red electrical tape—Hannah's last message from three years ago, leaving instructions to connect wires 4 and 7 on the high mountain tower to broadcast on public Coast Guard channel `121.5`.
+  4. **The Secret Binder:** Holds Elena's fake flight route slip, Tom's $42,000 hospital wire receipt, Halvorsen's Vanguard contract—and stapled right to page 1: **Safety Waiver #884, signed by COLE MERCER.**
 
 #### Scene 14 — The Truth
-- **Location / Weather:** Relay Outpost 4 main room / Campfire clearing outside; brittle dawn frost.
-- **Value Charge:** *Exposed Lies (--) -> Moral Reckoning & Cathartic Turn (+/-)*
-- **Critical Path:** Halvorsen arrives (or locks the exit bulkhead with the flare pistol/fuel leverage), calmly dropping the protector mask. The full conspiracy lands: Mara's smuggled Station 9 assays inside Case 04-B would trigger criminal indictments; Halvorsen was hired to drop Flight 402 near Outpost 4 cleanly, but the blizzard blew him 9 miles off mark.
-- **The Mirror (Shadow vs. Hero):** Halvorsen doesn't rant—he holds up Waiver #HB-884 in front of Tom, Mara, Elena, and Jun: *"Look at who signed the first sheet of paper, Mercer. I didn't build the Quiet Corridor. You cleared it for takeoff."*
-- **Two Consecutive Pivotal Choices:**
-  1. **Own Your Guilt (`Cole_Confessed`):** Confess everything openly to Tom and the group (breaking Halvorsen's psychological leverage and earning Elena's courage to expose Vanguard's radio lockouts), **OR** deflect/bury the waiver to keep tactical authority (preserving control at a steep cost to trust).
-  2. **Halvorsen's Fate (`Halvorsen_Fate`):** Restrain him to face testimony, exile him into the snow without gear, strike him down in the struggle, or lose him into the ridge fog if camp cohesion fractured.
+- **Where:** Locked inside Outpost 4 as morning breaks.
+- **Mood Shift:** *Every lie exposed -> Defining moral showdown*
+- **What Happens:** Halvorsen marches Tom and Elena inside at flare-gun point, calmly dropping his friendly act. He slides page 1 of the binder across the table in front of Tom and Cole: *"You signed the first sheet of paper, Mercer. I didn't build the Quiet Corridor. You cleared it for takeoff."*
+- **Two Crucial Choices:**
+  1. **Big Choice #4 (Own Your Mistake):** Confess openly in front of everyone (shattering Halvorsen's mind game, winning Tom's respect, and inspiring Elena to hand over Vanguard's radio override PIN), **OR** deflect/make excuses, **OR** slam the generator kill-switch to rush Halvorsen in pitch blackness.
+  2. **Halvorsen's Fate:** Tie him up to face arrest, lock him out in the snow, stop him lethally during the fight—or lose him into the ridge fog if team trust fell too low.
 
 ---
 
-### ACT VI — THE ESCAPE *(Full Circle & Earned Reckoning)*
+### ACT VI — THE ESCAPE *(Full Circle & Four Endings)*
 
 #### Scene 15 — Build the Way Out
-- **Location / Weather:** Relay Outpost 4 & Pine Hollow; brittle blue morning sky—**the storm ceiling is breaking** *(Pacing Valley before Finale)*.
-- **Value Charge:** *Shattered Aftermath (-) -> Unified Purpose (+)*
-- **Critical Path:** With the sky clearing, Vanguard's sweep helicopter will enter Kestrel Basin within 24 hours. The only real rescue is **hijacking the ridge weather mast on Kestrel Saddle** to broadcast Flight 402's distress coordinates *and* the Borehole 9 assay packet simultaneously across the **public 121.5 MHz Civilian Aviation Emergency Band**—forcing Coast Guard SAR and regional ATC to flood the airspace before Vanguard can sweep the valley.
-- **Ensemble Payoff (Every Character Function Unites):** Tom rigs the portable diesel inverter; Jun compiles the 121.5 MHz relay burst; Elena supplies Vanguard's frequency-jammer bypass code; Mara stabilizes the injured for the climb.
+- **Where:** Outpost 4 & Pine Hollow under a clear blue sky—**the storm is over** *(Breather Scene)*.
+- **Mood Shift:** *Shaken aftermath -> United mission*
+- **What Happens:** With the sky clear, Vanguard's cleanup chopper will fly into the valley by nightfall. The only way out is **hijacking the weather tower on Kestrel Ridge** to blast Flight 402's distress call and the toxic water proof across the **public Coast Guard channel (`121.5`)**—bringing real rescuers before Vanguard can strike.
+- **Everyone Pitches In:** Tom rigs the portable diesel generator; Elena gives Jun the 8-digit jammer bypass code; Mara patches up injuries—and you decide whether to haul the heavy **Case 04-B** up the mountain, pack only the small data drives, or leave the case behind.
 
 #### Scene 16 — The Journey
-- **Location / Weather:** Pine Hollow -> Frozen River Gorge -> Kestrel Ridge Trail -> Kestrel Saddle; hard afternoon climb, distant rotor thump echoing off distant peaks.
-- **Value Charge:** *Determined Push (+) -> Relentless Attrition (-)*
-- **Critical Path:** Multi-stage group trek hauling the generator cell, Case 04-B (if kept), and wounded survivors across cracking river ice and steep switchbacks.
-- **Optional Emotional Beat (`Hannah_Closure`):** Passing a snow-drifted stone cairn just below the saddle bearing a scrap of red electrical tape—Hannah's last resting marker.
+- **Where:** Steep, grueling climb from Pine Hollow across the frozen river up to Kestrel Ridge.
+- **Mood Shift:** *Determined climb -> Racing the clock*
+- **What Happens:** Halfway up the switchbacks, the distant *thump-thump-thump* of Vanguard's dark helicopter echoes across the valley floor far below. Just below the mountain pass, you can pause at **Hannah's stone memorial**—a small pile of rocks tied with faded red electrical tape where Cole finally says goodbye.
 
 #### Scene 17 — The Final Night
-- **Location / Weather:** Kestrel Saddle (exposed ridge pass); -30°C black night, howling ridge wind.
-- **Value Charge:** *Encircled Desperation (--) -> Defiant Endurance (+)*
-- **Critical Path (Full Circle to Scene 02 — *The Last Fire*):** The 121.5 MHz upload and homing lock require sustained generator heat and manual mast alignment through the coldest night of the storm.
-  - **Scene 02 was:** *Cole -> One Fire -> Own Survival.*
-  - **Scene 17 is:** *Cole -> Fire + Generator + Wounded Allies + Exposed Ridge -> Everyone's Survival.*
-- **Escalation:** Halfway through the night, a dark unlit helicopter sweeps the basin floor below with a white searchlight—Vanguard's Sweep-2 hunting the old camp. The ridge mast must hold until civilian SAR locks the public band.
+- **Where:** Kestrel Ridge—exposed mountain pass above the trees at -30°C.
+- **Mood Shift:** *Surrounded and freezing -> Defiant last stand*
+- **Full Circle to Scene 02 (*The Last Fire*):**
+  - **Scene 02 was:** *Cole -> One Fire -> Saving Himself.*
+  - **Scene 17 is:** *Cole -> Fire + Generator + Hurt Friends + Exposed Tower -> Saving Everyone.*
+- **The Climax:** Jun and Elena kick the tower live on public channel `121.5`. Far below in the pitch-black valley, Vanguard's white searchlight sweeps through Pine Hollow. When high winds snap the antenna clamp at 90%, Cole braces the freezing metal mast by hand until a warm human voice breaks through the static: **Coast Guard Rescue is twelve minutes out!**
 
 #### Scene 18 — Rescue
-- **Location / Weather:** Kestrel Saddle; brilliant gold-and-amber sunrise breaking over jagged white peaks.
-- **Value Charge:** *Exhausted Dread (-) -> Stunning Relief & Moral Weight (+)*
-- **Critical Path:** At first light, two bright orange-and-white **Civilian Coast Guard SAR twin-rotors** crest the southern pass, hailing on open 121.5 MHz. Down in the basin shadow, Vanguard's dark chopper banks sharply north and vanishes off radar.
-- **Character Payoffs:** Survivors react dynamically based on `Camp_Cohesion`, `Cole_Confessed`, and `Case_04B_Status`—Tom clasping Cole's shoulder (or turning silently away), Mara gripping the assay case, Jun finally dropping his sarcastic armor in disbelief, Elena breathing freely for the first time in days.
+- **Where:** Kestrel Ridge at golden sunrise.
+- **Mood Shift:** *Total exhaustion -> Stunning relief*
+- **What Happens:** Two bright orange-and-white **Coast Guard helicopters** swoop over the southern pass. Down in the valley shadow, Vanguard's dark chopper banks sharply north and flees. Every survivor reacts based on your choices throughout the story.
 
-#### Scene 19 — The Ending (4 Earned Resolutions)
-The final choice—shaped by what the player carried, confessed, and protected—answers McKee's **Controlling Idea** directly:
+#### Scene 19 — The Ending (4 Earned Endings)
+Your final choice at the helicopter ramp answers the story's big question directly:
 
-| Ending | Trigger / Requirements | What Happens | Thematic Verdict |
+| Ending | How You Get It | What Happens | What It Means |
 | :--- | :--- | :--- | :--- |
-| **Ending A — Quiet Extraction ("Home")** | Leave or burn **Case 04-B** (`BURNED`/`ABANDONED`) and board the SAR chopper cleanly. | Every living survivor flies out to warmth and safety. Officially, Flight 402 is logged as a winter storm tragedy. Halcyon Boreal settles quietly out of court; Cole walks free—carrying the exact silence he boarded the plane with. | *Negative Controlling Idea:* Safety bought with silence preserves the cold inside you. |
-| **Ending B — Burn the Ledger ("The Truth")** | Carry **Case 04-B** (`INTACT`/`COPIED`) onto the SAR chopper **AND** transmit/hand over the full Corridor Ledger (strongest if `Cole_Confessed = true`). | The Borehole 9 assays, Charter 218 transponder logs, and CVR hit federal investigators before Vanguard can touch them. Halcyon's cover-up shatters publicly, vindicating Hannah—and Cole voluntarily hands over Waiver #HB-884, walking off the tarmac toward prosecution with Tom and Mara standing beside him. | *Positive Controlling Idea:* Truth costs safety, yet it is the only warmth that actually endures. |
-| **Ending C — Off the Manifest ("Stay")** | Low `Camp_Cohesion` OR player explicitly chooses to slip away from the ridge before SAR touches down once the others are aboard. | The survivors lift off; Cole watches the orange rotors shrink over the peaks, then walks back down toward Pine Hollow—or stays with one fiercely loyal survivor who refuses civilization's ledger. *"They already wrote us off the manifest. Let them keep it."* | *Tragic/Defiant Resolution:* Rejecting both the corporate machine and the world that feeds it. |
-| **Ending D — The Last Watch ("Sacrifice")** | Triggered when the ridge mast relay freezes/fails during the final minutes (or if `Halvorsen_Fate == ESCAPED` brings Vanguard's ground sweep up the ridge) and Cole chooses to stay at the manual override. | Cole holds the manual mast clamp and keeps the fire lit on Kestrel Saddle so the 121.5 MHz lock never drops while Mara, Tom, Elena, and Jun lift clear with Case 04-B. Alone by the dying embers as sunrise hits his sister's cairn below, Cole finishes the watch Hannah started three winters ago. | *Mythic Self-Sacrifice:* Completing the Hero's Journey by giving others the dawn you couldn't buy for yourself. |
+| **Ending A — Quiet Escape ("Home")** | Leave **Case 04-B** behind and climb aboard cleanly. | Everyone flies home warm and safe. Officially, Flight 402 is blamed on winter ice. Halcyon pays quiet settlements and walks away free—and Cole carries his cold silence home with him. | *Safety bought with silence never really warms you up.* |
+| **Ending B — Expose Everything ("The Truth")** | Carry **Case 04-B** (or the copied proof) onto the rescue chopper **AND** hand the whole binder—including your own Waiver #884—to federal investigators. | Halcyon's cover-up explodes in the news. Hannah's plane is finally recovered and brought home. Cole faces court for his old signature—with Tom, Mara, and Jun standing right beside him on the runway. | *Truth costs safety, yet it's the only warmth that lasts.* |
+| **Ending C — Vanish Into the Woods ("Stay")** | Low team trust **OR** you step back off the landing pad once everyone else is safely aboard and wave the chopper away. | The orange helicopters vanish into the sunrise. Cole shoulders his pack and walks past Hannah's memorial back down to the quiet green shelter of Pine Hollow. *"They already crossed us off the passenger list. Let them keep it."* | *Walking away from the broken world completely.* |
+| **Ending D — The Last Watch ("Sacrifice")** | When the broken tower clamp threatens to drop the signal—or if Halvorsen escaped and led Vanguard up the ridge—Cole stays at the tower to hold the dish steady while everyone else lifts off with Case 04-B. | Tom, Mara, Elena, and Jun fly safely into the golden sky with the proof. Alone beside the dying fire as sunlight hits Hannah's red tape below, Cole finishes the watch his sister started three winters ago. | *Giving everyone else the sunrise you couldn't buy for yourself.* |
 
 ---
 <!-- NAV_FOOTER -->
-[← 02 — Characters & Archetypes](./02_characters_and_archetypes.md) &nbsp;|&nbsp; [Table of Contents](./README.md) &nbsp;|&nbsp; [04 — Mystery & Clue Architecture →](./04_mystery_and_clue_architecture.md)
+[← 02 — Meet the Survivors](./02_characters_and_archetypes.md) &nbsp;|&nbsp; [Table of Contents](./README.md) &nbsp;|&nbsp; [04 — The Mystery & Clues →](./04_mystery_and_clue_architecture.md)

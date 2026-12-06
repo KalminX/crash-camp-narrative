@@ -1,99 +1,97 @@
-# 01 — World Bible & Worldbuilding Archetypes
-
-> **Craft Frameworks Applied:** *The Game Narrative Toolbox* (Ch. 3 — World Overview Template, Micro-to-Macro Worldbuilding, Environmental Storytelling, Negative Space), *The Art of Game Design* (Lens of the World, Lens of Indirect Control), Structural Worldbuilding Archetypes.
+# 01 — The Valley & Timeline
 
 ---
 
-## 1. Worldbuilding Archetype Stack
+## 1. The Three Layers of This World
 
-Rather than inventing an isolated biome with tacked-on lore, the world of **Crash Camp** fuses **three structural worldbuilding archetypes** so the physical environment actively mirrors the psychological plot:
+The world of **Crash Camp** isn't just snowy scenery—it mirrors the fear and secrets inside the story on three levels:
 
-| Worldbuilding Archetype | Manifestation in Crash Camp | Psychological / Gameplay Purpose |
+| Layer | Where You See It | Why It Matters |
 | :--- | :--- | :--- |
-| **1. The Besieged Micro-World** | **The Campfire Circle** — a tiny ring of amber warmth pressed inward by -25°C dark, wind, hunger, and paranoia. | Forces constant triage and human friction; shrinking visibility makes every rustle in the pines feel threatening. |
-| **2. The Fallen / Scarred Place** | **The Kestrel Basin** — an unmapped sub-Arctic valley littered with weathered timber cuts, old surveyor cairns, and the frozen remains of **Charter 218**. | Turns exploration into archaeological storytelling; players deduce the valley's dark history from silent physical remains before anyone explains it. |
-| **3. The Utilitarian Corporate Shadow** | **Halcyon Boreal Logistics & Vanguard Recovery** — the invisible mainland bureaucracy whose ledgers, waivers, and "zero-witness protocols" reach into the wilderness via radio static and rotor blades. | Provides the human conspiracy engine; contrasts the raw physical honesty of snow and fire against cold institutional erasure. |
+| **1. The Tiny Safe Ring** | **The Campfire Circle** — a small patch of warm orange light surrounded by pitch-black woods, freezing wind, hunger, and suspicion. | Forces tough choices over firewood, food, and medicine. When you can only see ten feet into the trees, every snapping branch makes your heart race. |
+| **2. The Scarred Wilderness** | **Kestrel Valley** — a forgotten northern mountain valley marked with old chopped trees, rock piles, and the frozen camp of **Charter 218**. | Lets you piece together what happened years ago from quiet clues in the snow before anyone says a word. |
+| **3. The Cold Company Shadow** | **Halcyon Corp & Vanguard** — the powerful mainland company and its hired cleanup crew, reaching into the wild through radio static and helicopter blades. | Drives the mystery. Pits the raw, honest cold of nature against greedy people trying to erase their mistakes. |
 
 ---
 
-## 2. Micro-to-Macro World Architecture (*Game Narrative Toolbox*, Ch. 3)
+## 2. Zooming Out: From One Snow Clearing to a Whole Cover-Up
 
-Crash Camp uses **Bottom-Up (Micro-to-Macro) Worldbuilding**: the player starts face-down in a 40-meter snow clearing and gradually pieces together the wider industrial machinery through physical evidence.
+You start face-down in a single snowy clearing and slowly uncover the bigger picture through clues you find along the way.
 
-### A. The Macro World (Outside the Basin — Implied, Never Visited)
-- **Halcyon Boreal Logistics (HBL):** A privately held northern infrastructure and deep-geothermal extraction conglomerate operating remote sub-Arctic sites under lax provincial oversight.
-- **Station 9 (Boreal Borehole):** HBL's flagship winter extraction site 180 km north of the Kestrel Basin. Fourteen months before the game begins, management bypassed seismic casing tolerances to hit Q4 extraction milestones. The resulting **Thaw Breach** collapsed Borehole 9, killing 11 technicians and leaking heavy-metal brine and methane into a protected regional watershed. HBL classified the event as a *"natural permafrost slip"* and sealed the site for winter decommissioning.
-- **Whitepine Strip:** A privately leased gravel airstrip servicing northern contractors, lightly staffed and outside continuous civil air-traffic radar coverage.
-- **Vanguard Recovery Group:** An off-books corporate risk-mitigation and "asset continuity" firm retained by HBL's legal counsel. Vanguard manages sensitive freight transfers, silences audit anomalies, and operates **The Quiet Corridor**—routing inconvenient cargo or witnesses on unmonitored winter charters across the Kestrel Basin dead-zone.
+### Outside the Valley (Mentioned, Never Visited)
+- **Halcyon Corp:** A giant northern drilling and energy company that runs remote winter work sites far away from government inspectors.
+- **Station 9:** Halcyon's main northern drill site, 110 miles north of Kestrel Valley. Fourteen months ago, bosses skipped safety rules on an underground drill shaft to hit a deadline. The shaft caved in—known as **the Thaw Collapse**—killing 11 workers and leaking toxic chemicals into the local rivers and drinking water. Halcyon blamed a *"natural ice shift"* and shut the site down for winter.
+- **Whitepine Strip:** A tiny private gravel airstrip up north with almost no staff and outside normal airport radar.
+- **Vanguard:** A secret hired cleanup crew paid by Halcyon's lawyers. Vanguard handles shady deliveries, buries embarrassing files, and runs **"The Quiet Corridor"**—routing unwanted cargo or whistleblowers onto small winter planes flying over Kestrel Valley's radio dead-zone.
 
-### B. The Micro World (The Kestrel Basin — Playable Geography)
-A 14-kilometer glaciated alpine trough ringed by jagged magnetite-rich ridges in the deep northern interior.
+### Inside Kestrel Valley (The 8 Playable Areas)
+A nine-mile-wide mountain bowl ringed by steep, iron-rich peaks deep in the frozen north.
 
 ```mermaid
 flowchart TD
-    Z1["Zone 1: Crash Clearing (South Basin Floor)"] --> Z2["Zone 2: Timberline & Blood Trail (Dense Spruce)"]
-    Z2 --> Z3["Zone 3: Frozen River Gorge & Overhang"]
-    Z3 --> Z4["Zone 4: The Old Camp (Charter 218 Remains)"]
-    Z4 --> Z5["Zone 5: Pine Hollow (Permanent Crash Camp)"]
-    Z4 --> Z6["Zone 6: Repeater Ridge (Solar Mast)"]
-    Z5 --> Z7["Zone 7: Relay Outpost 4 (Kestrel Shoulder)"]
+    Z1["1. Crash Clearing (Valley Floor)"] --> Z2["2. The Pine Woods & Blood Trail"]
+    Z2 --> Z3["3. Frozen River Gorge"]
+    Z3 --> Z4["4. The Old Camp (Hannah's Camp)"]
+    Z4 --> Z5["5. Pine Hollow (Your Main Camp)"]
+    Z4 --> Z6["6. Radio Ridge (Solar Tower)"]
+    Z5 --> Z7["7. Outpost 4 (The Weather Shack)"]
     Z6 --> Z7
-    Z7 --> Z8["Zone 8: Kestrel Saddle (Extraction Ridge & 121.5 MHz Mast)"]
+    Z7 --> Z8["8. Kestrel Ridge (High Rescue Pass)"]
 ```
 
-| Zone | Physical Feel & Visual Identity | Narrative Role | Negative Space (For Level Design Expansion) |
-| :--- | :--- | :--- | :--- |
-| **1. Crash Clearing** | Gouged snow furrow, sheared fuselage of Tail N-402HB, tilted port wing, smoking turbine, scattered luggage. | Act I–II opening anchor; shifts from horror (night) to forensic crime scene (daylight). | Side debris pockets, tail-section hollow, ridge overlooks for optional personal-effect clues. |
-| **2. Timberline Pines** | Tight black-spruce corridors, knee-deep powder, broken branches, amber wind-drift snow. | Act II tracking ground; introduces navigation by tracks, blood, and sound. | Animal dens, windfall shelters, alternate game trails for scavenging wood/rations. |
-| **3. Frozen River Gorge** | Blue-black shelf ice over rushing sub-glacial meltwater, granite overhangs, treacherous crossings. | Act III & VI natural barrier; first meeting with Tom; tests physical vulnerability. | Ice caves, frozen logjams, washed-down debris from upstream Charter 218. |
-| **4. The Old Camp** | Collapsed olive-drab canvas tent, rusted food tins stacked neatly in threes, faded survey flagging, dead fire ring. | Act III emotional gut-punch; proves Charter 218 survivors lived here for 19 days. | Hidden cairn cache containing Hannah Mercer's sketches and bearing notches. |
-| **5. Pine Hollow (Crash Camp)** | Natural windbreak amphitheater of tall evergreens; player-fortified lean-to, woodpile, hooded low-smoke firepit. | Act IV living hub; shifts survival from solo grit to community management & campfire paranoia. | Expandable craft/storage plots, perimeter watch posts, individual survivor sleeping corners reflecting personality. |
-| **6. Repeater Ridge** | Wind-scoured granite shelf with a leaning 1990s VHF solar repeater box and snapped guy-wires. | Act III Act-Turn; where Jun helps decode Vanguard's sweep transmission. | Line-of-sight panorama overlooking the whole valley (visually foreshadows Relay Outpost 4's distant red obstruction light). |
-| **7. Relay Outpost 4** | Corrugated steel meteorological relay bunker bolted into dark granite; diesel tank, frost-rimmed bulkhead door, cramped archive bay, radio console. | Act V truth chamber; stripped of sci-fi cliches—smells of cold oil, wet wool, and paperwork. | Locked maintenance shed, generator annex, roof antenna catwalk. |
-| **8. Kestrel Saddle** | Exposed knife-edge alpine pass above the treeline; old weather mast retrofitted for 121.5 MHz high-band broadcast. | Act VI climax (The Final Night & Dawn Extraction); full visual echo of Scene 02's lone fire, now defending a whole group. | Rock windbreaks, defensive fire pits, flare drop zone. |
-
----
-
-## 3. Rules of the World (Internal Logic & Mechanical Synergy)
-
-Every game mechanic in *Crash Camp* has an airtight diegetic rule inside this world:
-
-1. **The Magnetite Dead-Zone Rule (Comms & Beacon Logic):**
-   Heavy iron-ore veins in Kestrel Ridge scatter standard low-wattage VHF and obstruct low-angle satellite handshakes from the basin floor. Standard emergency beacons (ELTs) cannot reach civilian Coast Guard relays from the crash clearing—*only* a high-gain receiver sitting on the ridge (**Relay Outpost 4**) can catch them. That is why Flight 402's beacon pinged `CHANNEL V-4` (Vanguard's ridge relay) instead of Search & Rescue.
-2. **The Thermal Law (Fire & Visibility):**
-   Night temperatures plunge to -28°C. Without fire, hypothermia is fatal within hours. However, smoke columns by day and open flames on exposed ridges by night are visible from aircraft at 4,000 feet. **Safe camps hide their smoke under dense pine canopy** (Act IV); **rescue camps burn openly on the ridge** (Act VI).
-3. **The Weather Ceiling Rule (The Ticking Clock):**
-   A stalled sub-Arctic storm front pins both civilian SAR and Vanguard's recovery chopper out of the valley for roughly **5 to 6 days**. The blizzard in Act IV is the storm's final violent surge; when the sky clears at the start of Act VI, **Vanguard's sweep helicopter is airborne.** That gives the entire campaign an organic, non-arbitrary deadline.
-4. **The Manifest & Chain-of-Custody Rule:**
-   Halcyon Boreal runs on obsessive bureaucracy—every crate has a stamped seal number, every passenger has a boarding coupon, every safety sign-off carries a printed initials stamp. That institutional paperwork is *both* how the company hides crimes and how the player proves them.
-
----
-
-## 4. Historical Timeline ("Before Impact")
-
-| Date / Window | Event | Traceable Evidence in the World |
+| Area | What It Looks & Feels Like | Its Role in the Story |
 | :--- | :--- | :--- |
-| **3 Years, 6 Months Ago** | Cole Mercer (then a mid-level compliance auditor) signs **Waiver #HB-884**, clearing Halcyon's private charter vendor (*Kestrel Air*) despite overdue fuel-manifold inspections. | Carbon copy archived inside Relay Outpost 4's Corridor Ledger (Act V). |
-| **3 Years Ago (Nov 2)** | **Charter 218** disappears crossing Kestrel Basin. On board: **Hannah Mercer** (26, junior hydrologist who flagged early Station 9 groundwater anomalies). Tomasz Kowalski had been paid a quiet bonus to sign off the aircraft's de-icing log. | Old Camp canvas shelter (Act III), Hannah's field journal (19 days of entries), stripped transponder in Outpost 4. |
-| **3 Years Ago (Nov 21)** | Hannah reaches Relay Outpost 4 alone, discovers Vanguard's transponder log, records a final cassette tape, and attempts to hike Kestrel Saddle in whiteout conditions. She never makes it off the ridge. | Final cassette tape & snow-buried trail cairn on the ridge approach (Act V–VI). |
-| **14 Months Ago** | **Borehole 9 Collapse ("The Thaw Breach")** kills 11 technicians and poisons the local watershed. HBL seals the site and begins quiet decommissioning. | Redacted incident memo in wreckage (Act II); unredacted assays inside Case 04-B (Act V). |
-| **48 Hours Before Impact** | Dr. Mara Okafor takes the dead whistleblower's forged boarding slot and slips raw medical/toxicity assays into **Case 04-B**. Vanguard retains **David Halvorsen** to intercept Case 04-B via a staged forced landing near Outpost 4. Elena Vasquez is coerced into filing an off-corridor transponder plan. Jun Park sneaks onto the jump seat after overhearing a Vanguard frequency check. | Boarding coupons, tampered fuel-cutoff valve, Elena's carbon flight-plan slip, CVR audio. |
-| **Day 0 — Nov 14, 21:40** | **Flight 402** enters the Kestrel whiteout. Halvorsen trips the sabotaged fuel cutoff—but unexpected crosswinds push the plane 9 miles south of Outpost 4 into the deep basin floor. **4 die; 6 survive.** | Scene 00 Prologue & Scene 01 Crash Clearing. |
+| **1. Crash Clearing** | Deep snow trench, broken plane body of Flight 402, tilted wing, smoking left engine, scattered bags. | Acts I–II home base. Starts as a terrifying night crash, then becomes a crime scene in daylight. |
+| **2. The Pine Woods** | Tight rows of dark snow-covered trees, knee-deep powder, snapped branches, whistling wind. | Act II tracking ground—you follow footprints and drops of blood through the trees. |
+| **3. Frozen River Gorge** | Groaning dark ice over rushing freezing water, high rock ledges, slippery crossings. | Act III & VI obstacle. Where you first meet mechanic Tom Kowalski sheltering under a cliff. |
+| **4. The Old Camp** | Collapsed green canvas tent, three rusted food cans stacked neatly on a stump, dead fire ring, notches carved in a tree. | Act III emotional gut-punch. Proves survivors from Charter 218 lived here for 19 days three years ago. |
+| **5. Pine Hollow (Main Camp)** | A sheltered bowl of tall, thick evergreens that hides smoke; a hand-built lean-to, woodpile, and sunken firepit. | Act IV camp hub. You build a home together—right before paranoia and a blizzard hit. |
+| **6. Radio Ridge** | Windy rock ledge with a leaning old solar radio box and snapped support wires. | Act III twist spot. Where Jun Park helps you catch Vanguard's chilling radio message—and where you spot a blinking red light far to the north. |
+| **7. Outpost 4** | A rusty 1980s metal weather shack bolted into the mountainside; diesel tank, heavy metal door, filing cabinets, radio desk. | Act V truth room. Smells like cold oil, rust, and damp paper—no sci-fi gimmicks, just ugly proof. |
+| **8. Kestrel Ridge** | Steep, bare mountain pass high above the trees with an old steel weather tower you can rewire for Coast Guard rescue. | Act VI finale (*The Final Night* and dawn rescue). Mirrors your lone campfire from Act I—now fighting to save the whole team. |
 
 ---
 
-## 5. Environmental Storytelling & Indirect Control Matrix (*Schell + Toolbox*)
+## 3. Four Rules That Make This World Tick
 
-Per `style_guide.txt` (*"The world is the primary interface"*) and Jesse Schell's **Lens of Indirect Control**, the world directs player attention and communicates lore without pop-up tutorials:
+Every survival challenge in *Crash Camp* follows real-world logic:
 
-| Zone / Scene | Silent Environmental Storytelling Cue | Indirect Control Pull (Where It Leads the Player) |
+1. **The Iron-Mountain Radio Trap (Why Rescue Didn't Come):**
+   Heavy iron ore inside the mountains blocks normal radio waves from leaving the valley floor. When Cole powers up Flight 402's emergency beacon in the snow clearing, the signal can't reach the Coast Guard—only a private relay dish perched high on the ridge (**Outpost 4**) picks it up. That's why the screen showed `CHANNEL V-4` (Vanguard's secret channel) instead of public Coast Guard channel `121.5`.
+2. **The Fire Rule (Warmth vs. Staying Hidden):**
+   Nights drop to -28°C (-18°F). Without fire, you freeze in hours. But smoke in the sky by day and open flames at night are easy to spot from helicopters. **To hide**, you build your fire under thick pine branches (Act IV). **To get rescued**, you burn bright and open on the high mountain ridge (Act VI).
+3. **The Storm Clock (Your Real Deadline):**
+   A massive winter storm keeps *every* helicopter—both Coast Guard and Vanguard—out of the valley for **5 to 6 days**. The blizzard in Act IV is the storm's final blast. When the sky clears at the start of Act VI, **Vanguard's cleanup chopper can finally fly.** That gives you a natural, nerve-wracking countdown.
+4. **The Paper Trail:**
+   Halcyon Corp keeps records of everything—stamped crate seals, passenger lists, signed safety waivers, and wire transfers. That obsession with paperwork is how they hide their crimes—and how you finally expose them.
+
+---
+
+## 4. What Happened Before the Crash (Timeline)
+
+| When | What Happened | Clues Left Behind in the Valley |
 | :--- | :--- | :--- |
-| **Crash Clearing (Night)** | Flickering amber turbine embers; red pulsing LED on the dead beacon half-buried in snow; empty sheared metal bracket on seat 2B where Case 04-B was bolted. | Warm light pulls player from wreckage -> rations -> beacon -> treeline deadfall logs. |
-| **Crash Clearing (Dawn)** | Cleanly scored brass fuel-cutoff fitting beside jagged torn aluminum; two divergent boot trails leaving the tail—one heavy & limping with blood drops, one brisk & clean heading north. | Blood trail draws player directly into Timberline Pines without a waypoint arrow. |
-| **The Old Camp** | Three rusted ration tins stacked upside-down on a stump (universal old trail sign for *shelter/water*); 19 knife-notches carved into a spruce trunk; a cracked lens with a piece of red electrical tape on the strap (Hannah's signature fix). | Draws player into inspecting the tent interior and lining up the ridge sightline on Hannah's map. |
-| **Pine Hollow Camp** | Each survivor's bedroll tells their truth: Tom sleeps gripping a wrench near the woodpile; Mara arranges bandages in strict clinical rows; Jun's corner is tangled with copper wire; Halvorsen's pack sits *packed and cinched* facing the exit trail; his boots lack the soot crust everyone else carries. | Attentive players notice Halvorsen's clean boots and pre-packed gear *two acts before* the reveal. |
-| **Relay Outpost 4** | A fresh diesel drip under the generator (someone ran it within 48 hours); a row of four weathered aircraft tail-number tags nailed inside a locker—including `N-218KA` (Charter 218); Case 04-B sitting dry on a steel bench with zero snow melt beneath it. | Immediately confirms someone from *the crash* brought Case 04-B here intentionally. |
+| **3½ Years Ago** | **Cole Mercer** (then a safety inspector) signs **Safety Waiver #884**, letting Halcyon's flight company (*Kestrel Air*) fly without finishing overdue engine checks. | A signed copy sitting on page 1 of the secret binder in Outpost 4 (Act V). |
+| **3 Years Ago (Nov 2)** | **Charter 218** disappears over Kestrel Valley. On board is **Hannah Mercer** (26, Cole's younger sister and a water scientist who spotted early toxic leaks at Station 9). Mechanic **Tom Kowalski** is paid hush money to sign a fake ice-check form. | Hannah's collapsed camp (Act III), her 19-day journal, and Charter 218's plane tracker locked inside Outpost 4. |
+| **3 Years Ago (Nov 21)** | Hannah makes it to Outpost 4 alone, discovers Vanguard's trap, records a final cassette tape with instructions to hijack the mountain tower, and tries to cross Kestrel Ridge in a blizzard. She never makes it off the mountain. | Her cassette tape (Act V) and a small pile of rocks with red tape near the mountain pass (Act VI). |
+| **14 Months Ago** | **The Thaw Collapse** caves in Borehole 9 at Station 9, killing 11 workers and poisoning nearby rivers. Halcyon blames nature and shuts the site down. | Hidden test files smuggled inside Case 04-B (Act V). |
+| **2 Days Before Crash** | **Dr. Mara Okafor** takes a dead coworker's canceled plane seat under a fake name and slips the real water-test proof into **Case 04-B**. Vanguard sends **David Halvorsen** to force the plane down near Outpost 4. **Elena Vasquez** is bullied into changing the plane's flight route and rescue beacon channel. **Jun Park** sneaks into the back jump seat after overhearing a shady radio check. | The passenger list, sawed fuel pipe, Elena's flight slip, and the plane's black box. |
+| **Crash Night (Nov 14, 9:40 PM)** | **Flight 402** enters the Kestrel blizzard. Halvorsen flips the sabotaged fuel shutoff—but wild crosswinds blow the plane 9 miles off course onto the deep valley floor. **4 die; 6 survive.** | Prologue & Act I. |
+
+---
+
+## 5. How the World Guides You Without Pop-Up Arrows
+
+Instead of giant glowing arrows telling you where to walk, small real-world details pull your eyes naturally:
+
+| Place | Small Clue You Notice | Where It Leads You |
+| :--- | :--- | :--- |
+| **Crash Clearing (Night)** | Glowing orange engine embers, a blinking red beacon half-buried in snow, and an empty metal bracket under Seat 2B. | Leads you naturally from the wreckage -> food crate -> rescue beacon -> firewood at the tree line. |
+| **Crash Clearing (Morning)** | Clean saw marks on the left engine's fuel pipe; two sets of footprints leaving the tail—one limping with blood, one steady heading straight north. | The blood trail pulls you right into the pine woods with no map marker needed. |
+| **The Old Camp** | Three rusted cans upside-down on a stump (an old wilderness trail sign); 19 knife notches in a tree trunk; cracked ski goggles patched with red electrical tape. | Pulls you into the tent to find Hannah's journal and match her compass direction to the distant ridge. |
+| **Pine Hollow Camp** | Everyone's gear tells a story: Tom sleeps clutching a wrench; Mara lines up bandages neatly; Jun's corner is tangled with wires; **Halvorsen's bag stays packed and pointed toward the north trail, and his boots have zero black crash soot on them.** | Sharp-eyed players can spot Halvorsen's clean boots *two whole acts before* the big reveal. |
+| **Outpost 4** | Fresh diesel oil dripping under a warm generator; four plane tail-tags hanging inside a locker (including `N-218KA`); **Case 04-B** sitting bone-dry on a metal bench with zero melted snow beneath it. | Proves instantly that someone from *Flight 402* carried Case 04-B here on purpose. |
 
 ---
 <!-- NAV_FOOTER -->
-[← 00 — Narrative Pillars & Concept](./00_narrative_pillars_and_concept.md) &nbsp;|&nbsp; [Table of Contents](./README.md) &nbsp;|&nbsp; [02 — Characters & Archetypes →](./02_characters_and_archetypes.md)
+[← 00 — The Big Idea & Story Rules](./00_narrative_pillars_and_concept.md) &nbsp;|&nbsp; [Table of Contents](./README.md) &nbsp;|&nbsp; [02 — Meet the Survivors →](./02_characters_and_archetypes.md)

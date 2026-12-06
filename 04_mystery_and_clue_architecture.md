@@ -1,128 +1,126 @@
-# 04 — Mystery, Sabotage & Diegetic Clue Architecture
-
-> **Craft Frameworks Applied:** *The Game Narrative Toolbox* (Ch. 3 — Environmental Storytelling & Lore Delivery), Fair-Play Detective/Mystery Structure, *The Art of Game Design* (Lens of Indirect Control & Lens of Curiosity).
+# 04 — The Mystery & Clues
 
 ---
 
-## 1. The Unredacted Truth Bible (Authoritative Canon)
+## 1. The Full Secret History (What Really Happened)
 
-This section is the ground truth against which every scene, line of dialogue, and physical prop is checked. **No clue may ever contradict these facts.**
+Every clue, line of dialogue, and item in *Crash Camp* fits together like puzzle pieces with zero plot holes. Here is the complete truth behind both crashes:
 
-### What Happened Three Years Ago (Charter 218)
-1. **Cole Mercer** signed **Compliance Waiver #HB-884** clearing Halcyon Boreal's flight vendor (*Kestrel Air*) despite overdue fuel-manifold inspections.
-2. Six months later, **Hannah Mercer** (junior hydrologist at Station 9) discovered early toxic heavy-metal brine seepage near Borehole 9 and booked a flight south aboard **Charter 218 (`N-218KA`)** carrying her field logs.
-3. **Vanguard Recovery** sabotaged Charter 218 over the Kestrel Basin iron-ore dead-zone, then paid Whitepine Strip mechanic **Tomasz Kowalski** hush money (clearing his late wife's hospital debt) to sign a backdated de-icing clearance so the crash looked like winter icing.
-4. Hannah survived the crash for **19 days** at **The Old Camp**, spotted the red obstruction light on Kestrel Ridge, reached **Relay Outpost 4**, found Charter 218's stripped transponder, recorded a **final cassette tape** with 121.5 MHz override instructions, and died trying to cross Kestrel Saddle in a whiteout.
+### Three Years Ago — Charter 218
+1. **Cole Mercer** (then a safety inspector) signed **Safety Waiver #884**, letting Halcyon Corp's flight company (*Kestrel Air*) fly without finishing overdue engine safety checks.
+2. Six months later, **Hannah Mercer** (Cole's younger sister, a water scientist at Station 9) discovered early toxic leaks near the drill site and boarded **Charter 218 (`N-218KA`)** with her water logs to expose them.
+3. **Vanguard** (Halcyon's secret cleanup crew) sabotaged Charter 218 over Kestrel Valley's iron-rock radio dead-zone. Then they paid Whitepine Strip mechanic **Tom Kowalski** $42,000 to clear his late wife's hospital bills in exchange for signing a fake ice-check form so the crash looked like bad weather.
+4. Hannah survived for **19 days** at **The Old Camp**, spotted the blinking red tower light on the north ridge, hiked up to **Outpost 4**, found Charter 218's plane tracker locked inside like a trophy, recorded a **final cassette tape** explaining how to hijack the rescue tower, and died trying to cross Kestrel Ridge in a blizzard.
 
-### What Happened on Flight 402 (Day 0 — Nov 14)
-1. Fourteen months ago, the **Thaw Breach** collapsed Borehole 9, killing 11 technicians. Halcyon sealed Station 9 for decommissioning and contracted **Cole Mercer** to escort the sealed titanium compliance archive (**Case 04-B**) south—assuming a compliant auditor who already signed #HB-884 would stay quiet.
-2. Two days before takeoff, Station 9 whistleblower **Dr. Henrik Lind** died abruptly. **Dr. Mara Okafor** forged her way onto Flight 402 under a canceled technician's name (*"S. Alverez"*) and slipped Lind's unredacted groundwater toxicity assays inside **Case 04-B** before the custody seal closed.
-3. Vanguard learned the assays had left Station 9 and dispatched **David Halvorsen** onto Flight 402. Before departure at Whitepine Strip:
-   - Vanguard coerced logistics clerk **Elena Vasquez** into filing an off-corridor transponder plan and setting Flight 402's Emergency Locator Transmitter (ELT) to **Channel V-4** (Vanguard's private ridge relay) instead of public `121.5 MHz`.
-   - **Jun Park** overheard a Vanguard frequency test mentioning `N-402HB` and stowed away on the aft jump seat.
-   - **Halvorsen** scored and rigged the port engine's manual fuel-cutoff relay so he could force a controlled descent near **Relay Outpost 4**, walk off with Case 04-B, and let Vanguard's winter chopper erase the scene.
-4. **Why the Plan Went Wrong:** Entering the Kestrel whiteout, Halvorsen stepped behind the cockpit bulkhead and tripped the fuel cutoff (captured on Captain Bell's CVR). Unforeseen 65-knot shear winds threw the crippled twin-turboprop **9 miles south** of Outpost 4 onto the basin floor. Four people died on impact; six survived.
-5. **What Halvorsen Did Before Act IV:** Uninjured in the aft bulkhead, Halvorsen unbolted Case 04-B from seat 2B while Cole was unconscious, hiked north in clean gaiters/boots, locked Case 04-B dry inside Relay Outpost 4, and started the diesel generator—only to realize the storm ceiling was locking in for 6 days. Needing fire, warmth, and eyes on the witnesses until Vanguard's Sweep-2 could fly, he grabbed two ration crates from Outpost 4 and walked back into **Pine Hollow (Scene 10)** posing as a lost survivor.
+### Today — Flight 402 (Nov 14)
+1. Fourteen months ago, the **Thaw Collapse** caved in Borehole 9 at Station 9, killing 11 workers and poisoning nearby rivers. Halcyon shut the site down and hired **Cole Mercer** to guard the locked metal archive box (**Case 04-B**) on the flight south—figuring an inspector who already signed Waiver #884 wouldn't ask questions.
+2. Two days before takeoff, a whistleblower at Station 9 (**Dr. Henrik Lind**) died suspiciously. **Dr. Mara Okafor** snuck onto Flight 402 using a canceled worker's seat (*"S. Alverez"*) and slipped Lind's raw water-test proof inside **Case 04-B** right before it was locked.
+3. Vanguard found out the proof had left Station 9 and put **David Halvorsen** on Flight 402. Before takeoff at Whitepine Strip:
+   - Vanguard bullied flight clerk **Elena Vasquez** into filing a hidden flight route and setting the plane's emergency beacon to **Channel V-4** (Vanguard's private ridge relay) instead of public Coast Guard channel `121.5`.
+   - Young radio tech **Jun Park** accidentally overheard a Vanguard radio check mentioning Flight 402 and snuck onto the back jump seat.
+   - **Halvorsen** sawed and rigged the left engine's fuel shutoff so he could force a rough landing right beside **Outpost 4**, walk off with Case 04-B, and let Vanguard's winter helicopter erase the evidence.
+4. **How His Plan Went Wrong:** Entering the blizzard over Kestrel Valley, Halvorsen stepped up to the cockpit door and tripped the fuel shutoff (caught on the black box!). Freak crosswinds slammed the crippled plane **9 miles south** of Outpost 4 onto the deep valley floor. Four people died on impact; six survived.
+5. **What Halvorsen Did Before Showing Up at Camp:** Unhurt in the sturdy front bulkhead seat, Halvorsen unscrewed Case 04-B from under Seat 2B while Cole was knocked out, hiked straight north in clean boots, locked the case dry inside Outpost 4, and fired up the diesel generator—then realized a massive 6-day blizzard was trapping everyone. Needing fire, medical help, and eyes on the witnesses until Vanguard's chopper could fly, he grabbed two dry food crates from Outpost 4's shelf and walked back down to **Pine Hollow (Scene 10)** pretending to be a lost survivor.
 
 ---
 
-## 2. Three-Layer Fair-Play Reveal Architecture
+## 2. How the Mystery Plays Fair (3 Layers of Clues)
 
-Great mysteries never cheat the player. Every twist in Act V is **visibly planted** in Acts I–IV under a plausible surface reading:
+Great mysteries never pull twists out of thin air. Every big surprise in Act V is **planted right in front of you** in Acts I–IV, disguised as something totally normal at first glance:
 
 ```mermaid
 flowchart LR
-    L1["LAYER 1 (Acts I-II): Surface Assumption — Freak blizzard & dead radio"] --> L2["LAYER 2 (Acts III-IV): Pattern Breaks — Scored valve, forged seat, old camp, V-4 sweep, soot-free boots"]
-    L2 --> L3["LAYER 3 (Act V): The Full Ledger — Outpost 4, CVR audio, Hannah's tape, Waiver #HB-884, Halvorsen unmasked"]
+    L1["ACTS I-II: What You Assume First — Freak storm & broken radio"] --> L2["ACTS III-IV: Things Don't Add Up — Sawed fuel pipe, fake ticket, Hannah's camp, V-4 radio threat, spotless boots"]
+    L2 --> L3["ACT V: The Whole Truth — Outpost 4, black box audio, Hannah's tape, Waiver #884, Halvorsen unmasked"]
 ```
 
-| Clue ID | Found In | Surface Misreading (First Glance) | True Meaning (After Act V) |
+| Clue | Found In | What You Think at First | What It Really Means |
 | :--- | :--- | :--- | :--- |
-| `CLUE_01` | Scene 00 / 01 | Seat 2B bracket broke in impact; Case 04-B was thrown into the snow. | The retaining bolts were **unscrewed cleanly**—Halvorsen removed Case 04-B minutes after impact while Cole was out cold. |
-| `CLUE_02` | Scene 02 | `SIGNAL ACKNOWLEDGED — CHANNEL V-4` means rescue heard us. | `V-4` is Vanguard's private ridge relay, pre-programmed by Elena under duress. Cole accidentally gave Vanguard the crash coordinates. |
-| `CLUE_03` | Scene 03 | Port engine fuel line sheared on spruce trunks. | Brass threads show **parallel tool scoring** from Halvorsen's pre-flight sabotage. |
-| `CLUE_04` | Scene 03 / 04 | Manifest error (*"S. Alverez, Male"*) is sloppy winter paperwork. | Mara Okafor took a canceled technician's boarding pass to smuggle Station 9's toxicity assays south. |
-| `CLUE_05` | Scene 03 | Two boot trails mean two survivors fled in panic. | The limping bloody trail east is Mara; the brisk, straight trail north is Halvorsen carrying Case 04-B straight toward Outpost 4. |
-| `CLUE_06` | Scene 07 | The Old Camp belonged to unlucky hikers or an old survey crew. | It was **Hannah Mercer's** 19-day camp from Charter 218—proving Halcyon has used Kestrel Basin as a disposal corridor for years. |
-| `CLUE_07` | Scene 10 | Halvorsen is a seasoned outdoorsman who kept his gear tidy. | His boots have **zero black jet-fuel soot**, and his "salvaged" ration crates have **dry cardboard seals**—taken from Outpost 4's storage shelf, not the burning snow wreckage. |
-| `CLUE_08` | Scene 11 | Someone panicked during the blizzard and tried to call for help. | Halvorsen re-pinged the ELT on `V-4` so Vanguard's Sweep-2 would lock Pine Hollow's new coordinates once the storm ceiling broke. |
+| **Clue 1** | Scene 00 / 01 | Seat 2B's bracket broke in the crash and Case 04-B flew into the snow. | The four bolts were **unscrewed neatly**—Halvorsen took Case 04-B right after impact while Cole was unconscious. |
+| **Clue 2** | Scene 02 | `SIGNAL RECEIVED — CHANNEL V-4` means rescue heard us! | `V-4` is Vanguard's private trap channel, set up by Elena under pressure. Cole accidentally sent Vanguard their location. |
+| **Clue 3** | Scene 03 | A pine tree tore open the left engine's fuel pipe. | The brass pipe has **clean parallel saw grooves** from Halvorsen's pre-flight sabotage. |
+| **Clue 4** | Scene 03 / 04 | The passenger list typo (*"S. Alverez, Male"*) is just sloppy paperwork. | Dr. Mara Okafor stole a canceled worker's pass to smuggle Station 9's toxic water proof south. |
+| **Clue 5** | Scene 03 | Two sets of footprints mean two panicked survivors ran off. | The limping bloody trail east is Mara; the steady straight trail north is Halvorsen carrying Case 04-B straight to Outpost 4. |
+| **Clue 6** | Scene 07 | The Old Camp belonged to unlucky hikers or campers years ago. | It was **Hannah Mercer's** 19-day camp from Charter 218—proving Halcyon has been making planes vanish here for years. |
+| **Clue 7** | Scene 10 | Halvorsen is just a neat outdoorsman who takes care of his gear. | His boots have **zero black crash soot**, and his "wreckage" food crates have **crisp dry cardboard** smelling of diesel—taken straight from Outpost 4's shelf. |
+| **Clue 8** | Scene 11 | Somebody panicked during the blizzard and tried to call for help. | Halvorsen stole the beacon and re-pinged `V-4` so Vanguard's helicopter would find Pine Hollow the moment the storm cleared. |
 
 ---
 
-## 3. Diegetic Artifact Catalog (Formatted for `DialogueUI`)
+## 3. All 13 Inspectable Clues & Items You Find
 
-Each inspectable artifact is written to fit Crash Camp's restrained, physical `DialogueUI.js` format: **short, tactile, zero exposition bloat, high forensic payoff.**
+Every item you examine in the game is short, vivid, and packs a real story punch:
 
-### Act I Artifacts
+### Act I Items
 
-#### `ART-01` — Seat 2B Custody Bracket *(Scene 01 — Fuselage Floor)*
-> **TAG:** `SEAT 2B — CARGO MOUNT`
-> **TEXT:** *"Steel tie-down plate bolted to the cabin rail. Empty. The four hex bolts aren't sheared—they're lying loose in the frost beside the seat track. Somebody didn't lose Case 04-B in the crash. Somebody unscrewed it."*
+#### Item 01 — Seat 2B Empty Bracket *(Scene 01 — Cabin Floor)*
+> **LABEL:** `SEAT 2B — CASE MOUNT`
+> **DESCRIPTION:** *"A heavy steel plate bolted to the cabin floor. Empty. The four bolts aren't snapped—they're sitting neatly in the frost beside the seat rail. Case 04-B didn't fly loose in the crash. Someone unscrewed it."*
 
-#### `ART-02` — Emergency Beacon Readout *(Scene 02 — Dawn)*
-> **TAG:** `ELT BEACON — LOG OUTPUT`
-> **TEXT:** *"TRANSMISSION LOCKED. RELAY ACK: CH-V4 [KESTREL NORTH]. No standard 121.5 MHz civil guard ping. Just four amber characters pulsing in the gray light—and then nothing but wind."*
-
----
-
-### Act II Artifacts
-
-#### `ART-03` — Soaked Flight Manifest *(Scene 03 — Cockpit Clipboard)*
-> **TAG:** `FLIGHT MANIFEST — N-402HB`
-> **TEXT:** *"Charter: Whitepine Strip to Fort Nelson. Crew: 2. Passengers: 7 listed. Seat 4A reads 'S. ALVEREZ (M)'—but the woman in the dark coat sat in 4A. Seat 1C is stamped 'D. HALVORSEN — ASSET ESCORT.' No entry at all for the kid in the aft jump seat."*
-
-#### `ART-04` — Port Engine Fuel Manifold *(Scene 03 — Detached Turbine)*
-> **TAG:** `PORT ENGINE — FUEL LINE`
-> **TEXT:** *"Frozen kerosene coats the snow, but look at the brass cutoff collar: two clean, parallel file marks biting halfway through the threads. Pine branches don't leave machinist grooves."*
-
-#### `ART-05` — Dropped Station 9 ID Badge *(Scene 04 — Timberline Trail)*
-> **TAG:** `HALCYON BOREAL ID — FROSTED`
-> **TEXT:** *"Lanyard snapped on a spruce branch above fresh blood drops. Photo matches the woman from Seat 4A: DR. MARA OKAFOR — MEDICAL / TOXICOLOGY, STATION 9. Cleared 'DECOMMISSIONING ONLY.' Not a single mention of her on the flight manifest."*
+#### Item 02 — Rescue Beacon Screen *(Scene 02 — Dawn)*
+> **LABEL:** `RESCUE BEACON — SCREEN`
+> **DESCRIPTION:** *"SIGNAL LOCKED. REPLY FROM: CHANNEL V-4 [KESTREL NORTH]. Not the public 121.5 Coast Guard rescue channel. Just four glowing amber letters in the gray dawn—and then nothing but wind."*
 
 ---
 
-### Act III Artifacts
+### Act II Items
 
-#### `ART-06` — Hannah's Cracked Ski Goggles *(Scene 07 — The Old Camp)*
-> **TAG:** `CRACKED GOGGLES — SNOWDRIFT`
-> **TEXT:** *"Yellow-tinted alpine lenses, spider-webbed down the left side. The frayed elastic strap is spliced together with a neat double-wrap of red electrical tape. Hannah fixed every loose strap she ever owned the exact same way."*
+#### Item 03 — Wet Passenger List *(Scene 03 — Cockpit Clipboard)*
+> **LABEL:** `PASSENGER LIST — FLIGHT 402`
+> **DESCRIPTION:** *"Whitepine Strip to Fort Nelson. Crew: 2. Passengers: 7 listed. Seat 4A says 'S. ALVEREZ (Male)'—but a woman in a dark coat sat in 4A. Seat 1C says 'D. HALVORSEN — SECURITY ESCORT.' Not a single line for the kid in the back jump seat."*
 
-#### `ART-07` — Hannah Mercer's Field Journal *(Scene 07 — Waterproof Pouch)*
-> **TAG:** `FIELD JOURNAL — H. MERCER (NOV, 3 YEARS AGO)`
-> **TEXT:** *"DAY 14: No search planes. Found the tail beacon—frequency crystal was swapped out before takeoff. Charter 218 wasn't icing. DAY 19: Saw a steady red obstruction light high on the north ridge through the break in the clouds. Leaving the camp at dawn. Bearing 018 true. If anyone finds this—don't trust the relay."*
+#### Item 04 — Left Engine Fuel Pipe *(Scene 03 — Broken Engine)*
+> **LABEL:** `LEFT ENGINE — FUEL PIPE`
+> **DESCRIPTION:** *"Frozen jet fuel stains the snow yellow-brown. Look closely at the brass fuel valve: two clean, parallel saw grooves cut halfway through the metal. Pine trees don't leave tool marks like that."*
 
-#### `ART-08` — Intercepted VHF Sweep Burst *(Scene 08 — Repeater Ridge)*
-> **TAG:** `VHF INTERCEPT — ENCRYPTED BURST`
-> **TEXT:** *"...Vanguard-Actual to Sweep-2... Beacon 402 pinged Kestrel South, grid 4-echo... storm ceiling holds 72 hours... hold bird at Whitepine until visibility clears... confirm Case 04-B intact on arrival... standard zero-witness protocol applies..."*
-
----
-
-### Act IV Artifacts
-
-#### `ART-09` — Halvorsen's Ration Crate Seal *(Scene 10 — Optional Camp Inspection)*
-> **TAG:** `RATION CRATE — SEAL #VR-09`
-> **TEXT:** *"Halvorsen said he pulled these two crates from the burned tail section. The waxed cardboard corners are crisp, bone-dry, and smell faintly of diesel oil—not jet fuel or scorched spruce."*
-
-#### `ART-10` — Snapped Tactical Glove Strap *(Scene 11 — Only if Player Chases Silhouette)*
-> **TAG:** `RIPPED NYLON STRAP — RIDGE TRAIL`
-> **TEXT:** *"Caught on a frozen juniper branch ten paces from the re-triggered ELT beacon. Matte black Kevlar-weave wrist tab—matches the cold-weather tactical gloves Halvorsen keeps clipped inside his parka."*
+#### Item 05 — Dropped Station 9 ID Badge *(Scene 04 — Pine Woods Trail)*
+> **LABEL:** `HALCYON ID BADGE — FROSTED`
+> **DESCRIPTION:** *"Clipped lanyard caught on a snapped spruce branch above fresh blood drops. Photo matches the woman from Seat 4A: DR. MARA OKAFOR — STATION 9 DOCTOR. Nowhere on the passenger list."*
 
 ---
 
-### Act V Artifacts (Relay Outpost 4)
+### Act III Items
 
-#### `ART-11` — Cockpit Voice Recorder (CVR) Transcript *(Scene 13 — Radio Bench)*
-> **TAG:** `CVR PLAYBACK — FLIGHT 402 (FINAL 14s)`
-> **TEXT:** *"[BELL]: Icing's heavy, holding 9,200—wait. Port cutoff light just went amber. Who opened the bulkhead door? Hey—step back from the console—[ALARM TONE]—engine one's dead! Get back to your—[STATIC / IMPACT]"*
+#### Item 06 — Hannah's Cracked Ski Goggles *(Scene 07 — The Old Camp)*
+> **LABEL:** `CRACKED SKI GOGGLES`
+> **DESCRIPTION:** *"Yellow snow lenses, spider-webbed down the left side. The frayed elastic strap is patched together with a neat double-wrap of red electrical tape. Hannah fixed every broken strap she ever owned the exact same way."*
 
-#### `ART-12` — Hannah's Final Cassette Tape *(Scene 13 — Outpost Desk)*
-> **TAG:** `MICROCASSETTE — H. MERCER`
-> **TEXT:** *"[BREATHING HARD, DIESEL HUM]: ...made it to the ridge shed. Charter 218's transponder is sitting in a metal locker like a trophy. They run a dead-zone relay out of here... I'm too frostbitten to wait them out. Leaving my notes taped under the console: bridge pins 4 and 7 on the saddle mast to force public 121.5 MHz. Cole—if you're ever stupid enough to come looking—don't walk out quiet."*
+#### Item 07 — Hannah Mercer's Field Journal *(Scene 07 — Waterproof Pouch)*
+> **LABEL:** `JOURNAL — HANNAH MERCER (3 YEARS AGO)`
+> **DESCRIPTION:** *"DAY 14: No search planes. Found the tail beacon—someone swapped the radio chip before takeoff. Charter 218 wasn't ice. DAY 19: Spotted a steady red light high on the north ridge when the clouds broke. Heading north at dawn—compass 018. If anyone finds this: don't trust the relay."*
 
-#### `ART-13` — The Corridor Ledger & Waiver #HB-884 *(Scene 13 — Locked Cabinet)*
-> **TAG:** `CORRIDOR LEDGER — PAGE 01`
-> **TEXT:** *"Four steel aircraft tail-tags clipped to the cover: N-114, N-189, N-218KA, and an empty hook stamped N-402HB. Inside: Elena Vasquez's off-corridor transponder filing; Tomasz Kowalski's $42,000 hospital wire receipt; David Halvorsen's Vanguard retainer. And stapled to the very front—the document that authorized Kestrel Air's private corridor three and a half years ago: COMPLIANCE WAIVER #HB-884. Signed: C. MERCER."*
+#### Item 08 — Caught Radio Message *(Scene 08 — Radio Ridge)*
+> **LABEL:** `VANGUARD RADIO MESSAGE`
+> **DESCRIPTION:** *"...Vanguard-Actual to Sweep-2... Beacon 402 spotted in Kestrel South... storm holds 72 hours... keep chopper at Whitepine until skies clear... confirm Case 04-B is intact... standard no-witness rule applies..."*
+
+---
+
+### Act IV Items
+
+#### Item 09 — Halvorsen's Food Crate *(Scene 10 — Optional Camp Check)*
+> **LABEL:** `FOOD CRATE — SEAL #VR-09`
+> **DESCRIPTION:** *"Halvorsen claimed he pulled these two crates from the burned plane tail. The waxed cardboard corners are crisp, bone-dry, and smell faintly of diesel oil—not jet fuel or smoke."*
+
+#### Item 10 — Torn Black Glove Strap *(Scene 11 — Only If You Chase the Shadow)*
+> **LABEL:** `TORN GLOVE STRAP — RIDGE TRAIL`
+> **DESCRIPTION:** *"Snagged on a frozen bush ten steps from the stolen rescue beacon. Matte-black heavy-duty wrist strap—matches the winter security gloves Halvorsen clips inside his coat."*
+
+---
+
+### Act V Items (Outpost 4)
+
+#### Item 11 — Flight 402 Black Box Recording *(Scene 13 — Radio Desk)*
+> **LABEL:** `BLACK BOX PLAYBACK — FINAL 14 SECONDS`
+> **DESCRIPTION:** *"[CAPTAIN BELL]: Ice is heavy, holding steady—wait. Left fuel cutoff light just went orange. Who opened the cockpit door? Hey—step back from the switch—[ALARM BLARING]—engine one's dead! Get back to your—[STATIC / CRASH]"*
+
+#### Item 12 — Hannah's Final Cassette Tape *(Scene 13 — Under the Desk)*
+> **LABEL:** `CASSETTE TAPE — HANNAH MERCER`
+> **DESCRIPTION:** *"[BREATHING HARD, GENERATOR HUM]: ...Made it to the ridge shack. Charter 218's plane tracker is sitting in a metal locker like a trophy. They run a fake rescue relay out of here... My hands are too frostbitten to wait them out. Taped my wiring notes under the desk: connect wires 4 and 7 on the ridge tower to force open public Coast Guard channel 121.5. Cole—if you ever come looking—don't walk out quiet."*
+
+#### Item 13 — The Secret Binder & Waiver #884 *(Scene 13 — Filing Cabinet)*
+> **LABEL:** `SECRET BINDER — PAGE 1`
+> **DESCRIPTION:** *"Four metal plane tail-tags clipped inside: N-114, N-189, N-218KA, and an empty hook stamped N-402HB. Inside: Elena Vasquez's hidden route form; Tom Kowalski's $42,000 hospital payout receipt; David Halvorsen's Vanguard hire contract. And stapled right to page 1—the paper that cleared Kestrel Air's dangerous route three and a half years ago: SAFETY WAIVER #884. Signed: COLE MERCER."*
 
 ---
 <!-- NAV_FOOTER -->
-[← 03 — Master Story Architecture](./03_master_story_architecture.md) &nbsp;|&nbsp; [Table of Contents](./README.md) &nbsp;|&nbsp; [05 — Dilemmas & Dialogue Guide →](./05_dilemmas_and_dialogue_guide.md)
+[← 03 — Full Story & Endings](./03_master_story_architecture.md) &nbsp;|&nbsp; [Table of Contents](./README.md) &nbsp;|&nbsp; [05 — Big Choices & Dialogue →](./05_dilemmas_and_dialogue_guide.md)
