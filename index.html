@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crash Camp — Narrative Direction Bible</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <style>
+    :root {
+      --bg: #141615;
+      --surface: #1b1e1c;
+      --surface-2: #222624;
+      --border: #2c312e;
+      --text: #e4e1da;
+      --text-muted: #9a9f99;
+      --accent: #d4a373;
+      --accent-dim: rgba(212, 163, 115, 0.14);
+      --quote-bg: #191c1a;
+      --code-bg: #101211;
+      --font-body: 'Newsreader', Georgia, serif;
+      --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+      --body-size: 18px;
+    }
+
+    html[data-theme="paper"] {
+      --bg: #f4f1ea;
+      --surface: #ebe6dc;
+      --surface-2: #e2dcd0;
+      --border: #d2cabd;
+      --text: #222422;
+      --text-muted: #5c605b;
+      --accent: #9a622e;
+      --accent-dim: rgba(154, 98, 46, 0.12);
+      --quote-bg: #ece7de;
+      --code-bg: #e7e1d6;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-ui);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Progress bar */
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0%;
+      background: var(--accent);
+      z-index: 200;
+      transition: width 80ms linear;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 290px 1fr;
+      min-height: 100vh;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border-right: 1px solid var(--border);
+      padding: 24px 18px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .brand {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+    }
+    .brand-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .brand-title {
+      font-family: var(--font-body);
+      font-size: 22px;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .controls {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .ctrl-btn {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 5px 9px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      cursor: pointer;
+    }
+    .ctrl-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .nav-group-label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin: 0 0 8px 8px;
+    }
+    .nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .nav-item button {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      border-left: 2px solid transparent;
+      color: var(--text-muted);
+      padding: 7px 10px;
+      font-family: var(--font-ui);
+      font-size: 13px;
+      cursor: pointer;
+      border-radius: 0 3px 3px 0;
+      display: flex;
+      gap: 8px;
+      align-items: baseline;
+    }
+    .nav-item button:hover {
+      color: var(--text);
+      background: var(--surface-2);
+    }
+    .nav-item button.active {
+      color: var(--text);
+      background: var(--accent-dim);
+      border-left-color: var(--accent);
+      font-weight: 500;
+    }
+    .nav-num {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+      min-width: 24px;
+    }
+
+    /* Mobile top bar */
+    .mobile-bar {
+      display: none;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .mobile-title {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    /* Main reading column */
+    .main {
+      padding: 48px 32px 96px;
+      max-width: 820px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .doc-meta {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    article.prose {
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.72;
+    }
+    article.prose h1 {
+      font-family: var(--font-body);
+      font-size: 2.05em;
+      line-height: 1.2;
+      margin: 0 0 20px;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+    article.prose h2 {
+      font-family: var(--font-ui);
+      font-size: 1.15em;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      margin: 42px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
+    }
+    article.prose h3 {
+      font-family: var(--font-ui);
+      font-size: 1.0em;
+      font-weight: 600;
+      margin: 28px 0 10px;
+      color: var(--accent);
+    }
+    article.prose h4 {
+      font-family: var(--font-mono);
+      font-size: 0.84em;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin: 22px 0 8px;
+      color: var(--text);
+    }
+    article.prose p { margin: 0 0 16px; }
+    article.prose ul, article.prose ol {
+      margin: 0 0 18px;
+      padding-left: 24px;
+    }
+    article.prose li { margin-bottom: 6px; }
+    article.prose a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    article.prose hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 34px 0;
+    }
+    article.prose blockquote {
+      margin: 18px 0;
+      padding: 14px 18px;
+      background: var(--quote-bg);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 3px 3px 0;
+      font-style: normal;
+    }
+    article.prose blockquote p:last-child { margin-bottom: 0; }
+    article.prose code {
+      font-family: var(--font-mono);
+      font-size: 0.78em;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      padding: 1px 5px;
+      border-radius: 3px;
+    }
+    article.prose pre {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 14px 16px;
+      overflow-x: auto;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    article.prose pre code {
+      border: none;
+      padding: 0;
+      background: transparent;
+      font-size: inherit;
+    }
+    article.prose table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0 26px;
+      font-family: var(--font-ui);
+      font-size: 14px;
+      line-height: 1.5;
+      display: block;
+      overflow-x: auto;
+    }
+    article.prose th, article.prose td {
+      border: 1px solid var(--border);
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    article.prose th {
+      background: var(--surface);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .mermaid-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 16px;
+      margin: 22px 0;
+      overflow-x: auto;
+      text-align: center;
+    }
+
+    .chapter-footer {
+      margin-top: 52px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .pager-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 10px 14px;
+      font-family: var(--font-ui);
+      font-size: 13px;
+      cursor: pointer;
+      max-width: 48%;
+    }
+    .pager-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .pager-label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+      z-index: 140;
+    }
+
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; }
+      .mobile-bar { display: flex; }
+      .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 290px;
+        z-index: 150;
+        transform: translateX(-100%);
+        transition: transform 180ms ease;
+      }
+      .sidebar.open { transform: translateX(0); }
+      .backdrop.open { display: block; }
+      .main { padding: 28px 18px 72px; }
+      .pager-btn { max-width: 100%; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <div class="backdrop" id="backdrop"></div>
+
+  <div class="mobile-bar">
+    <button class="ctrl-btn" id="menu-toggle">Contents</button>
+    <div class="mobile-title" id="mobile-chapter">Crash Camp</div>
+    <button class="ctrl-btn" id="mobile-theme">Paper</button>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-kicker">Narrative Direction</div>
+        <h1 class="brand-title">Crash Camp</h1>
+        <div class="brand-sub">The Quiet Corridor &mdash; 20 Scenes</div>
+      </div>
+
+      <div class="controls">
+        <button class="ctrl-btn" id="theme-toggle">Paper Mode</button>
+        <button class="ctrl-btn" id="font-dec">A-</button>
+        <button class="ctrl-btn" id="font-inc">A+</button>
+      </div>
+
+      <div>
+        <div class="nav-group-label">Overview</div>
+        <ul class="nav-list" id="nav-overview"></ul>
+      </div>
+
+      <div>
+        <div class="nav-group-label">Part I &mdash; Narrative Bible</div>
+        <ul class="nav-list" id="nav-bible"></ul>
+      </div>
+
+      <div>
+        <div class="nav-group-label">Part II &mdash; Scene Scripts</div>
+        <ul class="nav-list" id="nav-scripts"></ul>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="doc-meta">
+        <span id="meta-section">Crash Camp</span>
+        <span id="meta-readtime"></span>
+      </div>
+      <article class="prose" id="content">Loading...</article>
+      <div class="chapter-footer" id="chapter-footer"></div>
+    </main>
+  </div>
+
+  <script>
+    const CHAPTERS = [
+      { id: 'overview', group: 'overview', num: 'TOC', title: 'Table of Contents', file: 'README.md' },
+      { id: '00', group: 'bible', num: '00', title: 'Pillars & Concept', file: '00_narrative_pillars_and_concept.md' },
+      { id: '01', group: 'bible', num: '01', title: 'World Bible & Archetypes', file: '01_world_bible_and_archetypes.md' },
+      { id: '02', group: 'bible', num: '02', title: 'Characters & Web', file: '02_characters_and_archetypes.md' },
+      { id: '03', group: 'bible', num: '03', title: 'Master Story & Pacing', file: '03_master_story_architecture.md' },
+      { id: '04', group: 'bible', num: '04', title: 'Mystery & Clues', file: '04_mystery_and_clue_architecture.md' },
+      { id: '05', group: 'bible', num: '05', title: 'Dilemmas & Dialogue', file: '05_dilemmas_and_dialogue_guide.md' },
+      { id: '06', group: 'bible', num: '06', title: 'Schell Lenses Audit', file: '06_lenses_audit_checklist.md' },
+      { id: 'act-0-1', group: 'scripts', num: '0-I', title: 'Prologue & Act I: The Crash', file: 'scripts/act_0_and_1_the_crash.md' },
+      { id: 'act-2', group: 'scripts', num: 'II', title: 'Act II: Stranded', file: 'scripts/act_2_stranded.md' },
+      { id: 'act-3', group: 'scripts', num: 'III', title: 'Act III: The Forest', file: 'scripts/act_3_the_forest.md' },
+      { id: 'act-4', group: 'scripts', num: 'IV', title: 'Act IV: The Settlement', file: 'scripts/act_4_the_settlement.md' },
+      { id: 'act-5', group: 'scripts', num: 'V', title: 'Act V: The Truth', file: 'scripts/act_5_the_truth.md' },
+      { id: 'act-6', group: 'scripts', num: 'VI', title: 'Act VI: Escape & Endings', file: 'scripts/act_6_the_escape.md' }
+    ];
+
+    let currentIdx = 0;
+    let bodySize = Number(localStorage.getItem('cc_font_size')) || 18;
+    const savedTheme = localStorage.getItem('cc_theme') || 'dark';
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      localStorage.setItem('cc_theme', theme);
+      const label = theme === 'dark' ? 'Paper Mode' : 'Dark Mode';
+      document.getElementById('theme-toggle').textContent = label;
+      document.getElementById('mobile-theme').textContent = theme === 'dark' ? 'Paper' : 'Dark';
+      if (window.mermaid) {
+        mermaid.initialize({
+          startOnLoad: false,
+          theme: theme === 'dark' ? 'dark' : 'neutral',
+          securityLevel: 'loose'
+        });
+      }
+    }
+
+    function applyFontSize(sz) {
+      bodySize = Math.max(14, Math.min(24, sz));
+      document.documentElement.style.setProperty('--body-size', bodySize + 'px');
+      localStorage.setItem('cc_font_size', String(bodySize));
+    }
+
+    function buildNav() {
+      const lists = {
+        overview: document.getElementById('nav-overview'),
+        bible: document.getElementById('nav-bible'),
+        scripts: document.getElementById('nav-scripts')
+      };
+      CHAPTERS.forEach((ch, idx) => {
+        const li = document.createElement('li');
+        li.className = 'nav-item';
+        const btn = document.createElement('button');
+        btn.dataset.idx = idx;
+        btn.innerHTML = `<span class="nav-num">${ch.num}</span><span>${ch.title}</span>`;
+        btn.addEventListener('click', () => {
+          loadChapter(idx, true);
+          closeDrawer();
+        });
+        li.appendChild(btn);
+        lists[ch.group].appendChild(li);
+      });
+    }
+
+    function closeDrawer() {
+      document.getElementById('sidebar').classList.remove('open');
+      document.getElementById('backdrop').classList.remove('open');
+    }
+
+    async function loadChapter(idx, pushHash = false) {
+      currentIdx = idx;
+      const ch = CHAPTERS[idx];
+      if (pushHash) history.replaceState(null, '', '#' + ch.id);
+
+      document.querySelectorAll('.nav-item button').forEach(b => {
+        b.classList.toggle('active', Number(b.dataset.idx) === idx);
+      });
+      document.getElementById('mobile-chapter').textContent = ch.title;
+      document.getElementById('meta-section').textContent =
+        ch.group === 'scripts' ? 'Part II — Scene Scripts' :
+        ch.group === 'bible' ? 'Part I — Narrative Bible' : 'Crash Camp — The Quiet Corridor';
+
+      const contentEl = document.getElementById('content');
+      contentEl.innerHTML = '<p style="color:var(--text-muted)">Loading chapter...</p>';
+
+      try {
+        const res = await fetch('./' + ch.file);
+        if (!res.ok) throw new Error('Failed to load ' + ch.file);
+        let md = await res.text();
+        // Strip duplicate GitHub markdown nav footer since reader provides native pager buttons
+        md = md.replace(/\n---\n<!-- NAV_FOOTER -->[\s\S]*$/m, '');
+
+        const words = md.trim().split(/\s+/).length;
+        const mins = Math.max(1, Math.round(words / 220));
+        document.getElementById('meta-readtime').textContent = `${words.toLocaleString()} words · ~${mins} min read`;
+
+        contentEl.innerHTML = marked.parse(md, { gfm: true, breaks: false });
+
+        // Intercept internal .md links to navigate inside reader
+        contentEl.querySelectorAll('a[href]').forEach(a => {
+          const href = a.getAttribute('href');
+          if (!href || href.startsWith('http')) return;
+          const clean = href.replace(/^\.\//, '').replace(/^\.\.\//, '');
+          const matchIdx = CHAPTERS.findIndex(c => c.file === clean || c.file.endsWith('/' + clean));
+          if (matchIdx !== -1) {
+            a.addEventListener('click', (e) => {
+              e.preventDefault();
+              loadChapter(matchIdx, true);
+            });
+          }
+        });
+
+        // Render mermaid code blocks
+        const mermaidBlocks = contentEl.querySelectorAll('pre code.language-mermaid');
+        mermaidBlocks.forEach((code, i) => {
+          const pre = code.parentElement;
+          const wrap = document.createElement('div');
+          wrap.className = 'mermaid-wrap';
+          const div = document.createElement('div');
+          div.className = 'mermaid';
+          div.id = `mmd-${idx}-${i}`;
+          div.textContent = code.textContent;
+          wrap.appendChild(div);
+          pre.replaceWith(wrap);
+        });
+        if (mermaidBlocks.length && window.mermaid) {
+          try { await mermaid.run({ querySelector: '.mermaid' }); } catch (e) { console.warn('Mermaid render notice:', e); }
+        }
+
+        renderFooter(idx);
+        window.scrollTo({ top: 0, behavior: 'instant' });
+        updateProgress();
+      } catch (err) {
+        contentEl.innerHTML = `<p>Could not load chapter: ${err.message}</p>`;
+      }
+    }
+
+    function renderFooter(idx) {
+      const footer = document.getElementById('chapter-footer');
+      footer.innerHTML = '';
+      if (idx > 0) {
+        const prev = CHAPTERS[idx - 1];
+        const btn = document.createElement('button');
+        btn.className = 'pager-btn';
+        btn.innerHTML = `<span class="pager-label">Previous</span>${prev.title}`;
+        btn.addEventListener('click', () => loadChapter(idx - 1, true));
+        footer.appendChild(btn);
+      } else {
+        footer.appendChild(document.createElement('div'));
+      }
+      if (idx < CHAPTERS.length - 1) {
+        const next = CHAPTERS[idx + 1];
+        const btn = document.createElement('button');
+        btn.className = 'pager-btn';
+        btn.style.textAlign = 'right';
+        btn.innerHTML = `<span class="pager-label">Next</span>${next.title}`;
+        btn.addEventListener('click', () => loadChapter(idx + 1, true));
+        footer.appendChild(btn);
+      }
+    }
+
+    function updateProgress() {
+      const h = document.documentElement;
+      const max = h.scrollHeight - h.clientHeight;
+      const pct = max > 0 ? Math.min(100, Math.max(0, (h.scrollTop / max) * 100)) : 0;
+      document.getElementById('progress-bar').style.width = pct + '%';
+    }
+
+    window.addEventListener('scroll', updateProgress, { passive: true });
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'paper' : 'dark';
+      applyTheme(next);
+      loadChapter(currentIdx, false);
+    });
+    document.getElementById('mobile-theme').addEventListener('click', () => {
+      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'paper' : 'dark';
+      applyTheme(next);
+      loadChapter(currentIdx, false);
+    });
+    document.getElementById('font-dec').addEventListener('click', () => applyFontSize(bodySize - 1));
+    document.getElementById('font-inc').addEventListener('click', () => applyFontSize(bodySize + 1));
+    document.getElementById('menu-toggle').addEventListener('click', () => {
+      document.getElementById('sidebar').classList.toggle('open');
+      document.getElementById('backdrop').classList.toggle('open');
+    });
+    document.getElementById('backdrop').addEventListener('click', closeDrawer);
+
+    applyTheme(savedTheme);
+    applyFontSize(bodySize);
+    buildNav();
+
+    const hashId = location.hash.replace('#', '');
+    const startIdx = CHAPTERS.findIndex(c => c.id === hashId);
+    loadChapter(startIdx >= 0 ? startIdx : 0, false);
+  </script>
+</body>
+</html>
